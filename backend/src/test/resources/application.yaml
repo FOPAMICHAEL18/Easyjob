@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: prestavice-test
+
+  datasource:
+    url: jdbc:h2:mem:easyjob-test;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+server:
+  port: 0
+
+security:
+  jwt:
+    secret-key: test-secret-key-for-unit-tests-only-1234567890
+    expiration-time: 3600000
+
+app:
+  cors:
+    allowed-origins: http://localhost:5173

@@ -1,0 +1,40 @@
+name: CD — Déploiement automatique
+
+# Se déclenche uniquement quand la CI a réussi sur main (voir ci.yml).
+# INACTIF tant que les secrets ci-dessous ne sont pas configurés dans
+# GitHub -> Settings -> Secrets and variables -> Actions. C'est un choix
+# volontaire : le provisioning du serveur (VPS, HTTPS, nom de domaine — cf.
+# Phase 11 du DOSSIER-SOUTENANCE.md) reste une étape manuelle à faire une
+# première fois par l'étudiant avant que ce pipeline ait un serveur où
+# déployer.
+#
+# Secrets requis :
+#   SERVER_HOST     -> IP ou domaine du VPS
+#   SERVER_USER      -> utilisateur SSH (ex: root, ou un user dédié)
+#   SERVER_SSH_KEY    -> clé privée SSH (contenu du fichier, pas le chemin)
+#   SERVER_PROJECT_PATH -> chemin du projet sur le serveur (ex: /opt/easyjob)
+
+on:
+  workflow_run:
+    workflows: ["CI"]
+    branches: [main]
+    types: [completed]
+  # Permet aussi un déclenchement manuel depuis l'onglet Actions de GitHub
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    if: ${{ github.event.workflow_run.conclusion == 'success' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Déployer sur le serveur via SSH
+        uses: appleboy/ssh-action@v1
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          script: |
+            cd ${{ secrets.SERVER_PROJECT_PATH }}
+            git pull origin main
+            docker compose up --build -d
+            docker image prune -f

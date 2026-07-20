@@ -1,0 +1,1636 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.galand:prestavice >------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.15:run (default-cli) > test-compile @ prestavice >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ prestavice ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ prestavice ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ prestavice ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ prestavice ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.15:run (default-cli) < test-compile @ prestavice <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.15:run (default-cli) @ prestavice ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.15/spring-boot-buildpack-platform-3.5.15.pom
+Progress (1): 969 BProgress (1): 2.7 kBProgress (1): 3.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.15/spring-boot-buildpack-platform-3.5.15.pom (3.2 kB at 601 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.pom
+Progress (1): 1.3 kBProgress (1): 2.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.pom (2.3 kB at 6.6 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.pom
+Progress (1): 1.4 kBProgress (1): 2.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.pom (2.0 kB at 9.2 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.pom
+Progress (1): 749 BProgress (1): 1.6 kBProgress (1): 3.1 kBProgress (1): 4.8 kBProgress (1): 6.8 kBProgress (1): 9.8 kBProgress (1): 13 kB Progress (1): 15 kBProgress (1): 18 kBProgress (1): 21 kBProgress (1): 23 kBProgress (1): 23 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.pom (23 kB at 65 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/72/commons-parent-72.pom
+Progress (1): 705 BProgress (1): 1.6 kBProgress (1): 2.8 kBProgress (1): 4.2 kBProgress (1): 5.4 kBProgress (1): 7.7 kBProgress (1): 8.9 kBProgress (1): 11 kB Progress (1): 13 kBProgress (1): 15 kBProgress (1): 16 kBProgress (1): 18 kBProgress (1): 21 kBProgress (1): 23 kBProgress (1): 26 kBProgress (1): 29 kBProgress (1): 32 kBProgress (1): 36 kBProgress (1): 40 kBProgress (1): 42 kBProgress (1): 45 kBProgress (1): 48 kBProgress (1): 49 kBProgress (1): 52 kBProgress (1): 56 kBProgress (1): 57 kBProgress (1): 60 kBProgress (1): 63 kBProgress (1): 66 kBProgress (1): 69 kBProgress (1): 72 kBProgress (1): 74 kBProgress (1): 76 kBProgress (1): 78 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/72/commons-parent-72.pom (78 kB at 81 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom
+Progress (1): 908 BProgress (1): 2.2 kBProgress (1): 5.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.11.0-M2/junit-bom-5.11.0-M2.pom (5.7 kB at 28 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.pom
+Progress (1): 744 BProgress (1): 1.6 kBProgress (1): 3.6 kBProgress (1): 5.5 kBProgress (1): 6.8 kBProgress (1): 9.2 kBProgress (1): 13 kB Progress (1): 15 kBProgress (1): 17 kBProgress (1): 18 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.pom (18 kB at 57 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/71/commons-parent-71.pom
+Progress (1): 708 BProgress (1): 1.6 kBProgress (1): 2.8 kBProgress (1): 4.2 kBProgress (1): 5.4 kBProgress (1): 7.6 kBProgress (1): 8.9 kBProgress (1): 11 kB Progress (1): 13 kBProgress (1): 15 kBProgress (1): 16 kBProgress (1): 18 kBProgress (1): 21 kBProgress (1): 23 kBProgress (1): 26 kBProgress (1): 29 kBProgress (1): 32 kBProgress (1): 36 kBProgress (1): 40 kBProgress (1): 42 kBProgress (1): 45 kBProgress (1): 48 kBProgress (1): 50 kBProgress (1): 54 kBProgress (1): 56 kBProgress (1): 59 kBProgress (1): 62 kBProgress (1): 66 kBProgress (1): 67 kBProgress (1): 70 kBProgress (1): 73 kBProgress (1): 75 kBProgress (1): 78 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/71/commons-parent-71.pom (78 kB at 43 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.pom
+Progress (1): 744 BProgress (1): 1.8 kBProgress (1): 4.1 kBProgress (1): 5.7 kBProgress (1): 7.5 kBProgress (1): 10.0 kBProgress (1): 13 kB  Progress (1): 14 kBProgress (1): 17 kBProgress (1): 20 kBProgress (1): 24 kBProgress (1): 27 kBProgress (1): 30 kBProgress (1): 31 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.pom (31 kB at 81 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.pom
+Progress (1): 867 BProgress (1): 3.2 kBProgress (1): 5.6 kBProgress (1): 6.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.pom (6.1 kB at 8.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5-parent/5.5.2/httpclient5-parent-5.5.2.pom
+Progress (1): 837 BProgress (1): 2.2 kBProgress (1): 3.9 kBProgress (1): 8.4 kBProgress (1): 12 kB Progress (1): 15 kBProgress (1): 17 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5-parent/5.5.2/httpclient5-parent-5.5.2.pom (17 kB at 41 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/14/httpcomponents-parent-14.pom
+Progress (1): 805 BProgress (1): 2.2 kBProgress (1): 4.0 kBProgress (1): 5.9 kBProgress (1): 7.1 kBProgress (1): 8.5 kBProgress (1): 13 kB Progress (1): 13 kBProgress (1): 16 kBProgress (1): 19 kBProgress (1): 23 kBProgress (1): 25 kBProgress (1): 28 kBProgress (1): 30 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/14/httpcomponents-parent-14.pom (30 kB at 43 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/apache/27/apache-27.pom
+Progress (1): 745 BProgress (1): 2.1 kBProgress (1): 3.9 kBProgress (1): 7.3 kBProgress (1): 12 kB Progress (1): 16 kBProgress (1): 19 kBProgress (1): 19 kBProgress (1): 20 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/apache/27/apache-27.pom (20 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.3/junit-bom-5.13.3.pom
+Progress (1): 908 BProgress (1): 4.1 kBProgress (1): 5.7 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.3/junit-bom-5.13.3.pom (5.7 kB at 16 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.pom
+Progress (1): 883 BProgress (1): 2.9 kBProgress (1): 3.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.pom (3.9 kB at 19 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-parent/5.3.6/httpcore5-parent-5.3.6.pom
+Progress (1): 846 BProgress (1): 2.2 kBProgress (1): 3.9 kBProgress (1): 7.5 kBProgress (1): 10 kB Progress (1): 14 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-parent/5.3.6/httpcore5-parent-5.3.6.pom (14 kB at 58 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/13/httpcomponents-parent-13.pom
+Progress (1): 805 BProgress (1): 2.1 kBProgress (1): 4.1 kBProgress (1): 5.9 kBProgress (1): 7.1 kBProgress (1): 8.5 kBProgress (1): 12 kB Progress (1): 13 kBProgress (1): 16 kBProgress (1): 19 kBProgress (1): 23 kBProgress (1): 25 kBProgress (1): 28 kBProgress (1): 30 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/httpcomponents-parent/13/httpcomponents-parent-13.pom (30 kB at 106 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.pom
+Progress (1): 889 BProgress (1): 3.1 kBProgress (1): 3.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.pom (3.6 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.pom
+Progress (1): 1.2 kBProgress (1): 2.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.pom (2.8 kB at 12 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.pom
+Progress (1): 915 BProgress (1): 3.3 kBProgress (1): 3.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.pom (3.6 kB at 15 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-master/4.7.2/antlr4-master-4.7.2.pom
+Progress (1): 1.0 kBProgress (1): 2.9 kBProgress (1): 4.4 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-master/4.7.2/antlr4-master-4.7.2.pom (4.4 kB at 17 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom
+Progress (1): 1.0 kBProgress (1): 3.7 kBProgress (1): 4.3 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.pom (4.3 kB at 18 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.15/spring-boot-loader-tools-3.5.15.pom
+Progress (1): 1.0 kBProgress (1): 2.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.15/spring-boot-loader-tools-3.5.15.pom (2.2 kB at 11 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.15/spring-boot-buildpack-platform-3.5.15.jar
+Progress (1): 3.8/325 kBProgress (1): 8.0/325 kBProgress (1): 8.2/325 kBProgress (1): 25/325 kB Progress (1): 41/325 kBProgress (1): 57/325 kBProgress (1): 66/325 kBProgress (1): 82/325 kBProgress (1): 98/325 kBProgress (1): 115/325 kBProgress (1): 131/325 kBProgress (1): 139/325 kBProgress (1): 156/325 kBProgress (1): 172/325 kBProgress (1): 188/325 kBProgress (1): 197/325 kBProgress (1): 213/325 kBProgress (1): 229/325 kBProgress (1): 246/325 kBProgress (1): 262/325 kBProgress (1): 279/325 kBProgress (1): 295/325 kBProgress (1): 311/325 kBProgress (1): 325 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.15/spring-boot-buildpack-platform-3.5.15.jar (325 kB at 37 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar
+Downloading from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar
+Progress (1): 0/1.4 MBProgress (1): 0/1.4 MBProgress (1): 0/1.4 MBProgress (1): 0/1.4 MBProgress (1): 0.1/1.4 MBProgress (1): 0.1/1.4 MBProgress (1): 0.1/1.4 MBProgress (1): 0.1/1.4 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (2): 0.1/1.4 MB | 0/2.0 MBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 0.9/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 2.3/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 3.6/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 5.0/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 6.4/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 7.7/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 7.7/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 9.1/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 9.1/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 10/373 kB Progress (3): 0.1/1.4 MB | 0/2.0 MB | 12/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 13/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 15/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 16/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 17/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 19/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 20/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 21/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 23/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 24/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 26/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 27/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 27/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 28/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 28/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 30/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 30/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 31/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 31/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 32/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 32/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 34/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 35/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 36/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 38/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 39/373 kBProgress (3): 0.1/1.4 MB | 0/2.0 MB | 39/373 kBProgress (4): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 39/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 41/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 41/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 42/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 43/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 45/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 46/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 47/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 49/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 50/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 52/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 53/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 54/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 56/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 57/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 62/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 66/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 70/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 74/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 78/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 83/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 87/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 0.9/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 2.3/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 3.6/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 5.0/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 6.4/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 7.7/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 7.7/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 9.1/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 10/674 kB | 0.1/1.1 MB Progress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 10/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 12/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 13/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 13/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 15/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 16/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 16/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 17/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 17/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 19/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 20/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 21/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 23/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 24/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 26/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 27/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 28/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 29/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 30/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 31/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 33/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 34/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 36/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 37/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 38/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 40/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 41/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 42/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 44/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 45/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 46/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 48/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 49/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 51/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 52/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 53/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 55/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 59/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 59/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 91/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 95/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 100/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 63/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 67/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 72/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 76/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 80/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 84/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 89/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 93/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 97/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 101/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 105/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 110/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 114/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 118/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 122/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 104/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 108/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 112/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 117/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 127/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 131/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 135/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 139/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 143/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 148/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 152/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 156/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 160/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 160/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 160/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 165/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 169/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 169/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 173/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.1/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 121/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 125/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 129/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 133/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 133/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 138/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 138/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 142/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 142/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 146/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 146/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 150/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 155/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 155/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 159/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 163/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 163/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 167/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 172/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 176/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 180/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 180/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 180/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 184/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 184/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 184/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 184/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 184/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.1/1.4 MB | 0.2/2.0 MB | 188/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 188/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 177/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 182/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 186/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 190/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 194/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 198/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 203/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 207/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 211/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 215/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 220/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 224/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 193/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 197/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 201/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 205/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 210/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 214/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 218/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.1/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 222/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 239/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 239/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 239/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 239/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 240/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 257/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 255/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 271/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.2/2.0 MB | 288/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 288/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 288/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 288/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 288/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 304/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 319/373 kB | 273/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 319/373 kB | 289/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 319/373 kB | 291/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 319/373 kB | 307/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 307/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 307/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 307/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 307/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 324/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 340/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 340/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 340/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 356/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 364/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 381/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 381/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 397/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.2/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 413/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 430/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 446/674 kB | 0.3/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.3/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.4/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.5/2.0 MB | 336/373 kB | 446/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.5/2.0 MB | 336/373 kB | 463/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.5/2.0 MB | 336/373 kB | 479/674 kB | 0.4/1.1 MBProgress (5): 0.2/1.4 MB | 0.5/2.0 MB | 336/373 kB | 495/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 495/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 512/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 512/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 512/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 512/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 512/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.5/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 528/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 544/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 544/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 561/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 561/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 577/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 577/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 577/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 577/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 594/674 kB | 0.4/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 594/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 594/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 594/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 610/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 610/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 610/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 626/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 626/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 643/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 643/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.6/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.5/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.6/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 336/373 kB | 659/674 kB | 0.6/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 352/373 kB | 659/674 kB | 0.6/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 369/373 kB | 659/674 kB | 0.6/1.1 MBProgress (5): 0.3/1.4 MB | 0.7/2.0 MB | 373 kB | 659/674 kB | 0.6/1.1 MB                                                                            Downloaded from central: https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.17.1/commons-codec-1.17.1.jar (373 kB at 46 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.jar
+Progress (4): 0.3/1.4 MB | 0.7/2.0 MB | 659/674 kB | 0.6/1.1 MBProgress (4): 0.4/1.4 MB | 0.7/2.0 MB | 659/674 kB | 0.6/1.1 MBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 7.7/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 7.7/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 8.2/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 16/961 kB Progress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 16/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 33/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 33/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 33/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 49/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 66/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 82/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 82/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 98/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 98/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 659/674 kB | 0.6/1.1 MB | 98/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 674 kB | 0.6/1.1 MB | 98/961 kB                                                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.16.0/commons-lang3-3.16.0.jar (674 kB at 76 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar
+Progress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.6/1.1 MB | 98/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.6/1.1 MB | 98/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.6/1.1 MB | 98/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.6/1.1 MB | 115/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 115/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 131/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 139/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kBProgress (4): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kB | 7.7/909 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kB | 12/909 kB Progress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 156/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.8/2.0 MB | 0.7/1.1 MB | 172/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 172/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 172/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 188/961 kB | 12/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 188/961 kB | 29/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 205/961 kB | 29/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 205/961 kB | 45/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 205/961 kB | 45/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 221/961 kB | 45/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 221/961 kB | 61/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 221/961 kB | 61/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 238/961 kB | 61/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 238/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.7/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 254/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 78/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 94/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 111/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 111/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 111/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 270/961 kB | 127/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 287/961 kB | 127/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 303/961 kB | 127/909 kBProgress (5): 0.4/1.4 MB | 0.9/2.0 MB | 0.8/1.1 MB | 303/961 kB | 127/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 303/961 kB | 127/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 303/961 kB | 143/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 303/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 303/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 303/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 319/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 336/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 336/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 336/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 336/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 352/961 kB | 160/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 352/961 kB | 176/909 kBProgress (5): 0.4/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 352/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 352/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.8/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 369/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 385/961 kB | 193/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 385/961 kB | 209/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 385/961 kB | 209/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 385/961 kB | 225/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 401/961 kB | 225/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 401/961 kB | 225/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 401/961 kB | 242/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 401/961 kB | 242/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 401/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 418/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 418/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 418/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 434/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 451/961 kB | 258/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 451/961 kB | 274/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 451/961 kB | 274/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 451/961 kB | 291/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 451/961 kB | 291/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 467/961 kB | 291/909 kBProgress (5): 0.5/1.4 MB | 1.0/2.0 MB | 0.9/1.1 MB | 467/961 kB | 307/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 0.9/1.1 MB | 467/961 kB | 307/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 0.9/1.1 MB | 483/961 kB | 307/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 0.9/1.1 MB | 483/961 kB | 307/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 0.9/1.1 MB | 483/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 0.9/1.1 MB | 483/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 483/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 500/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 516/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 516/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 516/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 532/961 kB | 324/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 532/961 kB | 340/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 532/961 kB | 340/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 532/961 kB | 340/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 532/961 kB | 356/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 356/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 373/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 373/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 389/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 389/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 549/961 kB | 389/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 389/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 389/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 406/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 406/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.1/2.0 MB | 1.0/1.1 MB | 565/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 565/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 565/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 582/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 598/961 kB | 422/909 kBProgress (5): 0.5/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 598/961 kB | 438/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 598/961 kB | 438/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 598/961 kB | 438/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 614/961 kB | 438/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 614/961 kB | 455/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 614/961 kB | 455/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 614/961 kB | 471/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 614/961 kB | 471/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 471/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 471/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 631/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.0/1.1 MB | 647/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 647/961 kB | 487/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 647/961 kB | 504/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 647/961 kB | 504/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 664/961 kB | 504/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 664/961 kB | 504/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 680/961 kB | 504/909 kBProgress (5): 0.6/1.4 MB | 1.2/2.0 MB | 1.1/1.1 MB | 680/961 kB | 520/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 680/961 kB | 520/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 696/961 kB | 520/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 696/961 kB | 520/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 703/961 kB | 520/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 703/961 kB | 537/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 703/961 kB | 537/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 703/961 kB | 553/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 553/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 553/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 569/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 586/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 586/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 719/961 kB | 602/909 kBProgress (5): 0.6/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 735/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 735/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 752/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 752/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 768/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 768/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1/1.1 MB | 768/961 kB | 602/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 1.1 MB | 768/961 kB | 602/909 kB                                                                            Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.27.1/commons-compress-1.27.1.jar (1.1 MB at 64 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar
+Progress (4): 0.7/1.4 MB | 1.3/2.0 MB | 768/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 785/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 785/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 785/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 801/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 801/961 kB | 618/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 801/961 kB | 635/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 801/961 kB | 635/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 801/961 kB | 635/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 635/909 kBProgress (4): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kB | 7.7/243 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kB | 16/243 kB Progress (5): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kB | 25/243 kBProgress (5): 0.7/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kB | 25/243 kBProgress (5): 0.8/1.4 MB | 1.3/2.0 MB | 817/961 kB | 651/909 kB | 25/243 kBProgress (5): 0.8/1.4 MB | 1.3/2.0 MB | 834/961 kB | 651/909 kB | 25/243 kBProgress (5): 0.8/1.4 MB | 1.3/2.0 MB | 834/961 kB | 651/909 kB | 41/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 834/961 kB | 651/909 kB | 41/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 834/961 kB | 651/909 kB | 41/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 834/961 kB | 668/909 kB | 41/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 850/961 kB | 668/909 kB | 41/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 850/961 kB | 668/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 850/961 kB | 668/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 850/961 kB | 684/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 866/961 kB | 684/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 866/961 kB | 684/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 866/961 kB | 684/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 883/961 kB | 684/909 kB | 57/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 883/961 kB | 684/909 kB | 74/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 883/961 kB | 700/909 kB | 74/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 883/961 kB | 717/909 kB | 74/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 883/961 kB | 717/909 kB | 90/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 899/961 kB | 717/909 kB | 90/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 717/909 kB | 90/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 717/909 kB | 90/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 717/909 kB | 90/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 717/909 kB | 106/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 733/909 kB | 106/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 733/909 kB | 106/243 kBProgress (5): 0.8/1.4 MB | 1.4/2.0 MB | 916/961 kB | 733/909 kB | 106/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 916/961 kB | 733/909 kB | 106/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 916/961 kB | 733/909 kB | 123/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 932/961 kB | 733/909 kB | 123/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 733/909 kB | 123/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 733/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 733/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 733/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 733/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 750/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 750/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 750/909 kB | 139/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 750/909 kB | 156/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 750/909 kB | 172/243 kBProgress (5): 0.9/1.4 MB | 1.4/2.0 MB | 948/961 kB | 766/909 kB | 172/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 766/909 kB | 172/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 766/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 766/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 766/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 766/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 188/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 197/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 213/243 kBProgress (5): 0.9/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.5/2.0 MB | 948/961 kB | 782/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.5/2.0 MB | 948/961 kB | 799/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.5/2.0 MB | 948/961 kB | 799/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.5/2.0 MB | 948/961 kB | 799/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 948/961 kB | 799/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 948/961 kB | 815/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 961 kB | 815/909 kB | 213/243 kB    Progress (5): 1.0/1.4 MB | 1.6/2.0 MB | 961 kB | 815/909 kB | 213/243 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 961 kB | 815/909 kB | 213/243 kB                                                                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5.2/httpclient5-5.5.2.jar (961 kB at 47 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.jar
+Progress (4): 1.0/1.4 MB | 1.6/2.0 MB | 815/909 kB | 229/243 kBProgress (4): 1.0/1.4 MB | 1.6/2.0 MB | 815/909 kB | 243 kB                                                               Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.6/httpcore5-h2-5.3.6.jar (243 kB at 12 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.jar
+Progress (3): 1.0/1.4 MB | 1.6/2.0 MB | 815/909 kBProgress (4): 1.0/1.4 MB | 1.6/2.0 MB | 815/909 kB | 3.2/157 kBProgress (4): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 3.2/157 kBProgress (4): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 3.2/157 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 3.2/157 kB | 7.7/338 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 3.2/157 kB | 16/338 kB Progress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 3.2/157 kB | 16/338 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 20/157 kB | 16/338 kB Progress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 831/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 848/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.6/2.0 MB | 848/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 848/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 848/909 kB | 20/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 848/909 kB | 36/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 848/909 kB | 36/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 848/909 kB | 52/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 25/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 41/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 57/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 57/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 74/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 52/157 kB | 74/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 864/909 kB | 69/157 kB | 74/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 69/157 kB | 74/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 69/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 69/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 69/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 69/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 881/909 kB | 85/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 897/909 kB | 85/157 kB | 90/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 897/909 kB | 85/157 kB | 106/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 897/909 kB | 85/157 kB | 106/338 kBProgress (5): 1.0/1.4 MB | 1.7/2.0 MB | 897/909 kB | 85/157 kB | 123/338 kBProgress (5): 1.0/1.4 MB | 1.8/2.0 MB | 897/909 kB | 85/157 kB | 123/338 kBProgress (5): 1.0/1.4 MB | 1.8/2.0 MB | 897/909 kB | 101/157 kB | 123/338 kBProgress (5): 1.0/1.4 MB | 1.8/2.0 MB | 897/909 kB | 101/157 kB | 123/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 101/157 kB | 123/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 101/157 kB | 123/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 118/157 kB | 123/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 118/157 kB | 123/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 118/157 kB | 139/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 118/157 kB | 156/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 118/157 kB | 156/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 134/157 kB | 156/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 134/157 kB | 172/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 151/157 kB | 172/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 151/157 kB | 172/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 151/157 kB | 172/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 151/157 kB | 172/338 kBProgress (5): 1.1/1.4 MB | 1.8/2.0 MB | 897/909 kB | 151/157 kB | 188/338 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 151/157 kB | 188/338 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 151/157 kB | 188/338 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 151/157 kB | 205/338 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 157 kB | 205/338 kB                                                                            Downloaded from central: https://repo.maven.apache.org/maven2/org/tomlj/tomlj/1.0.0/tomlj-1.0.0.jar (157 kB at 7.0 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar
+Progress (4): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 213/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 221/338 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 221/338 kB | 7.7/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 221/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 221/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 238/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 254/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 254/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 270/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 270/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 270/338 kB | 8.2/20 kBProgress (5): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 270/338 kB | 20 kB                                                                           Downloaded from central: https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar (20 kB at 866 B/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.15/spring-boot-loader-tools-3.5.15.jar
+Progress (4): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 287/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 287/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 897/909 kB | 287/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 909 kB | 287/338 kB    Progress (4): 1.1/1.4 MB | 1.9/2.0 MB | 909 kB | 303/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 909 kB | 303/338 kB                                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.6/httpcore5-5.3.6.jar (909 kB at 39 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar
+Progress (3): 1.1/1.4 MB | 1.9/2.0 MB | 319/338 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 319/338 kB | 7.7/468 kBProgress (4): 1.1/1.4 MB | 1.9/2.0 MB | 319/338 kB | 16/468 kB Progress (4): 1.1/1.4 MB | 1.9/2.0 MB | 319/338 kB | 16/468 kBProgress (4): 1.1/1.4 MB | 2.0/2.0 MB | 319/338 kB | 16/468 kBProgress (4): 1.1/1.4 MB | 2.0/2.0 MB | 319/338 kB | 32/468 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 32/468 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 49/468 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 49/468 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 57/468 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 57/468 kB | 7.7/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 57/468 kB | 12/58 kB Progress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 57/468 kB | 29/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 57/468 kB | 33/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 73/468 kB | 33/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 73/468 kB | 33/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 319/338 kB | 90/468 kB | 33/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 336/338 kB | 90/468 kB | 33/58 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 338 kB | 90/468 kB | 33/58 kB                                                                         Downloaded from central: https://repo.maven.apache.org/maven2/org/antlr/antlr4-runtime/4.7.2/antlr4-runtime-4.7.2.jar (338 kB at 14 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar
+Progress (4): 1.2/1.4 MB | 2.0/2.0 MB | 106/468 kB | 33/58 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 115/468 kB | 33/58 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 115/468 kB | 33/58 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 123/468 kB | 33/58 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 123/468 kB | 49/58 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 123/468 kB | 58 kB                                                             Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/shared/maven-common-artifact-filters/3.4.0/maven-common-artifact-filters-3.4.0.jar (58 kB at 2.4 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar
+Progress (3): 1.2/1.4 MB | 2.0/2.0 MB | 139/468 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 139/468 kB | 7.7/168 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 139/468 kB | 8.2/168 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 139/468 kB | 8.2/168 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 156/468 kB | 8.2/168 kBProgress (4): 1.2/1.4 MB | 2.0/2.0 MB | 156/468 kB | 25/168 kB Progress (4): 1.2/1.4 MB | 2.0/2.0 MB | 164/468 kB | 25/168 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 164/468 kB | 25/168 kB | 7.7/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 164/468 kB | 25/168 kB | 11/149 kB Progress (5): 1.2/1.4 MB | 2.0/2.0 MB | 164/468 kB | 25/168 kB | 11/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 25/168 kB | 11/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 41/168 kB | 11/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 57/168 kB | 11/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 57/168 kB | 28/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 57/168 kB | 44/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 57/168 kB | 44/149 kBProgress (5): 1.2/1.4 MB | 2.0/2.0 MB | 180/468 kB | 57/168 kB | 44/149 kBProgress (5): 1.2/1.4 MB | 2.0 MB | 180/468 kB | 57/168 kB | 44/149 kB                                                                          Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar (2.0 MB at 78 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-shade-plugin/3.6.0/maven-shade-plugin-3.6.0.jar
+Progress (4): 1.2/1.4 MB | 180/468 kB | 74/168 kB | 44/149 kBProgress (4): 1.2/1.4 MB | 180/468 kB | 74/168 kB | 61/149 kBProgress (5): 1.2/1.4 MB | 180/468 kB | 74/168 kB | 61/149 kB | 7.7/150 kBProgress (5): 1.2/1.4 MB | 180/468 kB | 74/168 kB | 61/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 180/468 kB | 74/168 kB | 61/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 197/468 kB | 74/168 kB | 61/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 205/468 kB | 74/168 kB | 61/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 205/468 kB | 74/168 kB | 77/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 205/468 kB | 90/168 kB | 77/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 213/468 kB | 90/168 kB | 77/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 213/468 kB | 106/168 kB | 77/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 229/468 kB | 106/168 kB | 77/149 kB | 8.2/150 kBProgress (5): 1.3/1.4 MB | 229/468 kB | 106/168 kB | 77/149 kB | 16/150 kB Progress (5): 1.3/1.4 MB | 229/468 kB | 106/168 kB | 77/149 kB | 16/150 kBProgress (5): 1.3/1.4 MB | 229/468 kB | 106/168 kB | 77/149 kB | 33/150 kBProgress (5): 1.3/1.4 MB | 246/468 kB | 106/168 kB | 77/149 kB | 33/150 kBProgress (5): 1.3/1.4 MB | 246/468 kB | 123/168 kB | 77/149 kB | 33/150 kBProgress (5): 1.3/1.4 MB | 262/468 kB | 123/168 kB | 77/149 kB | 33/150 kBProgress (5): 1.3/1.4 MB | 262/468 kB | 123/168 kB | 93/149 kB | 33/150 kBProgress (5): 1.3/1.4 MB | 262/468 kB | 123/168 kB | 93/149 kB | 49/150 kBProgress (5): 1.3/1.4 MB | 262/468 kB | 139/168 kB | 93/149 kB | 49/150 kBProgress (5): 1.3/1.4 MB | 279/468 kB | 139/168 kB | 93/149 kB | 49/150 kBProgress (5): 1.3/1.4 MB | 279/468 kB | 139/168 kB | 93/149 kB | 66/150 kBProgress (5): 1.3/1.4 MB | 279/468 kB | 139/168 kB | 110/149 kB | 66/150 kBProgress (5): 1.3/1.4 MB | 279/468 kB | 156/168 kB | 110/149 kB | 66/150 kBProgress (5): 1.3/1.4 MB | 279/468 kB | 156/168 kB | 110/149 kB | 66/150 kBProgress (5): 1.3/1.4 MB | 295/468 kB | 156/168 kB | 110/149 kB | 66/150 kBProgress (5): 1.3/1.4 MB | 295/468 kB | 156/168 kB | 110/149 kB | 82/150 kBProgress (5): 1.3/1.4 MB | 311/468 kB | 156/168 kB | 110/149 kB | 82/150 kBProgress (5): 1.3/1.4 MB | 311/468 kB | 156/168 kB | 110/149 kB | 90/150 kBProgress (5): 1.3/1.4 MB | 311/468 kB | 168 kB | 110/149 kB | 90/150 kB                                                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-util/1.4.1/maven-resolver-util-1.4.1.jar (168 kB at 6.2 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar
+Progress (4): 1.3/1.4 MB | 311/468 kB | 110/149 kB | 98/150 kBProgress (4): 1.3/1.4 MB | 311/468 kB | 110/149 kB | 115/150 kBProgress (5): 1.3/1.4 MB | 311/468 kB | 110/149 kB | 115/150 kB | 7.7/125 kBProgress (5): 1.3/1.4 MB | 328/468 kB | 110/149 kB | 115/150 kB | 7.7/125 kBProgress (5): 1.3/1.4 MB | 328/468 kB | 110/149 kB | 115/150 kB | 11/125 kB Progress (5): 1.3/1.4 MB | 328/468 kB | 110/149 kB | 115/150 kB | 11/125 kBProgress (5): 1.3/1.4 MB | 328/468 kB | 110/149 kB | 131/150 kB | 11/125 kBProgress (5): 1.3/1.4 MB | 328/468 kB | 110/149 kB | 131/150 kB | 28/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 110/149 kB | 131/150 kB | 28/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 110/149 kB | 131/150 kB | 44/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 126/149 kB | 131/150 kB | 44/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 126/149 kB | 131/150 kB | 61/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 126/149 kB | 147/150 kB | 61/125 kBProgress (5): 1.3/1.4 MB | 344/468 kB | 126/149 kB | 150 kB | 61/125 kB                                                                           Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-shade-plugin/3.6.0/maven-shade-plugin-3.6.0.jar (150 kB at 5.4 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar
+Progress (4): 1.3/1.4 MB | 360/468 kB | 126/149 kB | 61/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 61/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 61/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 77/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 77/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 93/125 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 110/125 kBProgress (5): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 110/125 kB | 7.7/73 kBProgress (5): 1.3/1.4 MB | 360/468 kB | 142/149 kB | 110/125 kB | 16/73 kB Progress (5): 1.3/1.4 MB | 360/468 kB | 149 kB | 110/125 kB | 16/73 kB                                                                          Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/resolver/maven-resolver-api/1.4.1/maven-resolver-api-1.4.1.jar (149 kB at 5.3 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar
+Progress (4): 1.3/1.4 MB | 360/468 kB | 110/125 kB | 25/73 kBProgress (4): 1.3/1.4 MB | 360/468 kB | 110/125 kB | 25/73 kBProgress (4): 1.3/1.4 MB | 377/468 kB | 110/125 kB | 25/73 kBProgress (4): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 25/73 kBProgress (4): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 41/73 kBProgress (5): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 41/73 kB | 7.7/52 kBProgress (5): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 41/73 kB | 12/52 kB Progress (5): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 57/73 kB | 12/52 kBProgress (5): 1.3/1.4 MB | 393/468 kB | 110/125 kB | 57/73 kB | 29/52 kBProgress (5): 1.3/1.4 MB | 393/468 kB | 125 kB | 57/73 kB | 29/52 kB                                                                        Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar (125 kB at 4.4 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar
+Progress (4): 1.3/1.4 MB | 410/468 kB | 57/73 kB | 29/52 kBProgress (4): 1.3/1.4 MB | 410/468 kB | 73 kB | 29/52 kB   Progress (4): 1.3/1.4 MB | 410/468 kB | 73 kB | 45/52 kB                                                        Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-commons/9.7/asm-commons-9.7.jar (73 kB at 2.6 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar
+Progress (3): 1.3/1.4 MB | 410/468 kB | 52 kB                                             Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar (52 kB at 1.8 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.10/jdependency-2.10.jar
+Progress (2): 1.4/1.4 MB | 410/468 kBProgress (2): 1.4/1.4 MB | 426/468 kBProgress (3): 1.4/1.4 MB | 426/468 kB | 7.7/509 kBProgress (3): 1.4/1.4 MB | 426/468 kB | 8.2/509 kBProgress (4): 1.4/1.4 MB | 426/468 kB | 8.2/509 kB | 7.7/328 kBProgress (4): 1.4/1.4 MB | 426/468 kB | 8.2/509 kB | 16/328 kB Progress (4): 1.4/1.4 MB | 426/468 kB | 8.2/509 kB | 25/328 kBProgress (4): 1.4/1.4 MB | 426/468 kB | 25/509 kB | 25/328 kB Progress (4): 1.4/1.4 MB | 426/468 kB | 41/509 kB | 25/328 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 41/509 kB | 25/328 kB | 7.7/416 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 41/509 kB | 25/328 kB | 16/416 kB Progress (5): 1.4/1.4 MB | 426/468 kB | 41/509 kB | 25/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 57/509 kB | 25/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 57/509 kB | 41/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 57/509 kB | 57/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 426/468 kB | 57/509 kB | 74/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 57/509 kB | 74/328 kB | 24/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 57/509 kB | 74/328 kB | 40/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 74/509 kB | 74/328 kB | 40/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 90/509 kB | 74/328 kB | 40/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 106/509 kB | 74/328 kB | 40/416 kBProgress (5): 1.4/1.4 MB | 442/468 kB | 106/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 106/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 123/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 131/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 139/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 156/509 kB | 74/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 156/509 kB | 90/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 164/509 kB | 90/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 180/509 kB | 90/328 kB | 57/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 180/509 kB | 90/328 kB | 73/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 180/509 kB | 90/328 kB | 90/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 180/509 kB | 90/328 kB | 106/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 180/509 kB | 106/328 kB | 106/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 188/509 kB | 106/328 kB | 106/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 205/509 kB | 106/328 kB | 106/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 205/509 kB | 106/328 kB | 122/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 205/509 kB | 123/328 kB | 122/416 kBProgress (5): 1.4/1.4 MB | 459/468 kB | 221/509 kB | 123/328 kB | 122/416 kBProgress (5): 1.4/1.4 MB | 468 kB | 221/509 kB | 123/328 kB | 122/416 kB    Progress (5): 1.4/1.4 MB | 468 kB | 238/509 kB | 123/328 kB | 122/416 kBProgress (5): 1.4/1.4 MB | 468 kB | 238/509 kB | 123/328 kB | 139/416 kBProgress (5): 1.4/1.4 MB | 468 kB | 238/509 kB | 139/328 kB | 139/416 kB                                                                        Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.15/spring-boot-loader-tools-3.5.15.jar (468 kB at 15 kB/s)
+Progress (4): 1.4/1.4 MB | 254/509 kB | 139/328 kB | 139/416 kBProgress (4): 1.4/1.4 MB | 254/509 kB | 139/328 kB | 139/416 kBProgress (4): 1.4 MB | 254/509 kB | 139/328 kB | 139/416 kB                                                               Downloaded from central: https://repo.maven.apache.org/maven2/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar (1.4 MB at 44 kB/s)
+Progress (3): 254/509 kB | 139/328 kB | 155/416 kBProgress (3): 254/509 kB | 156/328 kB | 155/416 kBProgress (3): 270/509 kB | 156/328 kB | 155/416 kBProgress (3): 287/509 kB | 156/328 kB | 155/416 kBProgress (3): 303/509 kB | 156/328 kB | 155/416 kBProgress (3): 303/509 kB | 156/328 kB | 172/416 kBProgress (3): 319/509 kB | 156/328 kB | 172/416 kBProgress (3): 336/509 kB | 156/328 kB | 172/416 kBProgress (3): 352/509 kB | 156/328 kB | 172/416 kBProgress (3): 352/509 kB | 156/328 kB | 188/416 kBProgress (3): 352/509 kB | 172/328 kB | 188/416 kBProgress (3): 369/509 kB | 172/328 kB | 188/416 kBProgress (3): 369/509 kB | 188/328 kB | 188/416 kBProgress (3): 385/509 kB | 188/328 kB | 188/416 kBProgress (3): 385/509 kB | 205/328 kB | 188/416 kBProgress (3): 385/509 kB | 205/328 kB | 204/416 kBProgress (3): 401/509 kB | 205/328 kB | 204/416 kBProgress (3): 401/509 kB | 205/328 kB | 221/416 kBProgress (3): 401/509 kB | 221/328 kB | 221/416 kBProgress (3): 418/509 kB | 221/328 kB | 221/416 kBProgress (3): 418/509 kB | 238/328 kB | 221/416 kBProgress (3): 418/509 kB | 238/328 kB | 237/416 kBProgress (3): 434/509 kB | 238/328 kB | 237/416 kBProgress (3): 434/509 kB | 238/328 kB | 253/416 kBProgress (3): 451/509 kB | 238/328 kB | 253/416 kBProgress (3): 467/509 kB | 238/328 kB | 253/416 kBProgress (3): 467/509 kB | 254/328 kB | 253/416 kBProgress (3): 467/509 kB | 270/328 kB | 253/416 kBProgress (3): 467/509 kB | 270/328 kB | 270/416 kBProgress (3): 467/509 kB | 287/328 kB | 270/416 kBProgress (3): 483/509 kB | 287/328 kB | 270/416 kBProgress (3): 500/509 kB | 287/328 kB | 270/416 kBProgress (3): 500/509 kB | 287/328 kB | 286/416 kBProgress (3): 500/509 kB | 303/328 kB | 286/416 kBProgress (3): 500/509 kB | 319/328 kB | 286/416 kBProgress (3): 500/509 kB | 319/328 kB | 303/416 kBProgress (3): 500/509 kB | 319/328 kB | 319/416 kBProgress (3): 500/509 kB | 319/328 kB | 335/416 kBProgress (3): 500/509 kB | 319/328 kB | 352/416 kBProgress (3): 500/509 kB | 319/328 kB | 368/416 kBProgress (3): 509 kB | 319/328 kB | 368/416 kB                                                  Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.16.1/commons-io-2.16.1.jar (509 kB at 15 kB/s)
+Progress (2): 319/328 kB | 385/416 kBProgress (2): 328 kB | 385/416 kB                                     Downloaded from central: https://repo.maven.apache.org/maven2/org/jdom/jdom2/2.0.6.1/jdom2-2.0.6.1.jar (328 kB at 9.8 kB/s)
+Progress (1): 401/416 kBProgress (1): 416 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/vafer/jdependency/2.10/jdependency-2.10.jar (416 kB at 12 kB/s)
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.15)
+
+04:30:15.596 INFO  c.g.prestavice.PrestaviceApplication - Starting PrestaviceApplication using Java 21.0.11 with PID 17868 (C:\Users\USER\easyjob-fullstack\backend\target\classes started by USER in C:\Users\USER\easyjob-fullstack\backend)
+04:30:15.628 INFO  c.g.prestavice.PrestaviceApplication - No active profile set, falling back to 1 default profile: "default"
+04:30:15.632 DEBUG o.s.boot.SpringApplication - Loading source class com.galand.prestavice.PrestaviceApplication
+04:30:16.152 DEBUG o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Refreshing org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext@2a448449
+04:30:26.248 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+04:30:26.490 DEBUG o.s.b.a.AutoConfigurationPackages - @EnableAutoConfiguration was declared on a class in the package 'com.galand.prestavice'. Automatic @Repository and @Entity scanning is enabled.
+04:30:27.259 INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 860 ms. Found 8 JPA repository interfaces.
+04:30:35.531 DEBUG o.s.b.w.e.t.TomcatServletWebServerFactory - Code archive: C:\Users\USER\.m2\repository\org\springframework\boot\spring-boot\3.5.15\spring-boot-3.5.15.jar
+04:30:35.535 DEBUG o.s.b.w.e.t.TomcatServletWebServerFactory - Code archive: C:\Users\USER\.m2\repository\org\springframework\boot\spring-boot\3.5.15\spring-boot-3.5.15.jar
+04:30:35.539 DEBUG o.s.b.w.e.t.TomcatServletWebServerFactory - None of the document roots [src/main/webapp, public, static] point to a directory and will be ignored.
+04:30:35.735 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+04:30:35.949 INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+04:30:35.949 INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.55]
+04:30:36.622 INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+04:30:36.634 DEBUG o.s.b.w.s.c.ServletWebServerApplicationContext - Published root WebApplicationContext as ServletContext attribute with name [org.springframework.web.context.WebApplicationContext.ROOT]
+04:30:36.638 INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 20482 ms
+04:30:38.502 INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+04:30:39.433 INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.53.Final
+04:30:39.982 INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+04:30:46.912 INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+04:30:47.657 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+04:30:57.797 INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1b317e7d
+04:30:57.805 INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+04:30:58.560 WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+04:30:58.760 INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 9.1
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+04:31:27.247 INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+04:31:38.581 INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+04:31:47.537 DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping filters: springSecurityFilterChain urls=[/*] order=-100, characterEncodingFilter urls=[/*] order=-2147483648, formContentFilter urls=[/*] order=-9900, requestContextFilter urls=[/*] order=-105, jwtAuthFilter urls=[/*] order=2147483647
+04:31:47.541 DEBUG o.s.b.w.s.ServletContextInitializerBeans - Mapping servlets: dispatcherServlet urls=[/]
+04:31:48.293 DEBUG o.s.b.w.s.f.OrderedRequestContextFilter - Filter 'requestContextFilter' configured for use
+04:31:48.309 DEBUG o.s.b.w.s.f.OrderedCharacterEncodingFilter - Filter 'characterEncodingFilter' configured for use
+04:31:48.309 DEBUG o.s.b.w.s.DelegatingFilterProxyRegistrationBean$1 - Filter 'springSecurityFilterChain' configured for use
+04:31:48.313 DEBUG o.s.b.w.s.f.OrderedFormContentFilter - Filter 'formContentFilter' configured for use
+04:31:49.887 INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+04:32:02.064 INFO  o.s.s.c.a.a.c.InitializeAuthenticationProviderBeanManagerConfigurer$InitializeAuthenticationProviderManagerConfigurer - Global AuthenticationManager configured with AuthenticationProvider bean with name authenticationProvider
+04:32:02.068 WARN  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with an AuthenticationProvider bean. UserDetailsService beans will not be used by Spring Security for automatically configuring username/password login. Consider removing the AuthenticationProvider bean. Alternatively, consider using the UserDetailsService in a manually instantiated DaoAuthenticationProvider. If the current configuration is intentional, to turn off this warning, increase the logging level of 'org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer' to ERROR
+04:32:05.826 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerMapping - 53 mappings in 'requestMappingHandlerMapping'
+04:32:07.533 DEBUG o.s.w.s.h.SimpleUrlHandlerMapping - Patterns [/webjars/**, /**, /swagger-ui/**, /swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/**, /webjars/*swagger-ui/*swagger-initializer.js, /webjars/*swagger-ui/5.32.0/*swagger-initializer.js] in 'resourceHandlerMapping'
+04:32:08.609 WARN  o.s.s.c.a.w.c.AuthorizeHttpRequestsConfigurer$AuthorizationManagerRequestMatcherRegistry - One of the patterns in [GET, /api/v1/professions/**, /api/v1/towns/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+04:32:08.637 WARN  o.s.s.c.a.w.c.AuthorizeHttpRequestsConfigurer$AuthorizationManagerRequestMatcherRegistry - One of the patterns in [GET, /api/v1/artisans/**, /api/v1/avis/**] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+04:32:08.661 WARN  o.s.s.c.a.w.c.AuthorizeHttpRequestsConfigurer$AuthorizationManagerRequestMatcherRegistry - One of the patterns in [GET, /api/v1/requests, /api/v1/requests/profession/**, /api/v1/requests/town/**, /api/v1/requests/district] is missing a leading slash. This is discouraged; please include the leading slash in all your request matcher patterns. In future versions of Spring Security, leaving out the leading slash will result in an exception.
+04:32:10.459 DEBUG o.s.w.s.m.m.a.RequestMappingHandlerAdapter - ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+04:32:11.223 DEBUG o.s.w.s.m.m.a.ExceptionHandlerExceptionResolver - ControllerAdvice beans: 2 @ExceptionHandler, 1 ResponseBodyAdvice
+04:32:14.254 INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+04:32:14.414 DEBUG o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+
+============================
+CONDITIONS EVALUATION REPORT
+============================
+
+
+Positive matches:
+-----------------
+
+   AopAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.auto=true) matched (OnPropertyCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration matched:
+      - @ConditionalOnClass found required class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   ApplicationAvailabilityAutoConfiguration#applicationAvailability matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.availability.ApplicationAvailability; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: io.r2dbc.spi.ConnectionFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.PooledDataSourceAvailable PooledDataSource found supported DataSource; NestedCondition on DataSourceAutoConfiguration.PooledDataSourceCondition.ExplicitType @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (DataSourceAutoConfiguration.PooledDataSourceCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource,javax.sql.XADataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceAutoConfiguration.PooledDataSourceConfiguration#jdbcConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.jdbc.JdbcConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceConfiguration.Hikari matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+      - @ConditionalOnProperty (spring.datasource.type=com.zaxxer.hikari.HikariDataSource) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: javax.sql.DataSource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourceInitializationConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jdbc.datasource.init.DatabasePopulator' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.sql.init.SqlDataSourceScriptDatabaseInitializer,org.springframework.boot.autoconfigure.sql.init.SqlR2dbcScriptDatabaseInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.HikariPoolDataSourceMetadataProviderConfiguration matched:
+      - @ConditionalOnClass found required class 'com.zaxxer.hikari.HikariDataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate', 'org.springframework.transaction.TransactionManager' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - Default DispatcherServlet did not find dispatcher servlet beans (DispatcherServletAutoConfiguration.DefaultDispatcherServletCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRegistration' (OnClassCondition)
+      - DispatcherServlet Registration did not find servlet registration bean (DispatcherServletAutoConfiguration.DispatcherServletRegistrationCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletRegistrationConfiguration#dispatcherServletRegistration matched:
+      - @ConditionalOnBean (names: dispatcherServlet types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet' (OnBeanCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration matched:
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnWarDeployment the application is not deployed as a WAR file. (OnWarDeploymentCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.TomcatWebServerFactoryCustomizerConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol' (OnClassCondition)
+
+   ErrorMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ErrorMvcAutoConfiguration#basicErrorController matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.error.ErrorController; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration#errorAttributes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.error.ErrorAttributes; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.DefaultErrorViewResolverConfiguration#conventionErrorViewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.DispatcherServlet; SearchStrategy: all) found bean 'dispatcherServlet'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.servlet.error.ErrorViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration matched:
+      - @ConditionalOnBooleanProperty (server.error.whitelabel.enabled=true) matched (OnPropertyCondition)
+      - ErrorTemplate Missing did not find error template view (ErrorMvcAutoConfiguration.ErrorTemplateMissingCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#beanNameViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ErrorMvcAutoConfiguration.WhitelabelErrorViewConfiguration#defaultErrorView matched:
+      - @ConditionalOnMissingBean (names: error; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   GenericCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.GenericCacheConfiguration automatic cache type (CacheCondition)
+
+   HibernateJpaAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean', 'jakarta.persistence.EntityManager', 'org.hibernate.engine.spi.SessionImplementor' (OnClassCondition)
+
+   HibernateJpaConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   HttpClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.client.ClientHttpRequestFactory' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (NotReactiveWebApplicationCondition)
+
+   HttpClientAutoConfiguration#clientHttpRequestFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.http.client.ClientHttpRequestFactoryBuilder<?>; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpClientAutoConfiguration#clientHttpRequestFactorySettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.http.client.ClientHttpRequestFactorySettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpEncodingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.filter.CharacterEncodingFilter' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (server.servlet.encoding.enabled=true) matched (OnPropertyCondition)
+
+   HttpEncodingAutoConfiguration#characterEncodingFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.CharacterEncodingFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.HttpMessageConverter' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (HttpMessageConvertersAutoConfiguration.NotReactiveWebApplicationCondition)
+
+   HttpMessageConvertersAutoConfiguration#messageConverters matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.http.HttpMessageConverters; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.StringHttpMessageConverter' (OnClassCondition)
+
+   HttpMessageConvertersAutoConfiguration.StringHttpMessageConverterConfiguration#stringHttpMessageConverter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.StringHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+
+   JacksonAutoConfiguration.Jackson2ObjectMapperBuilderCustomizerConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperBuilderConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperBuilderConfiguration#jacksonObjectMapperBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.Jackson2ObjectMapperBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.http.converter.json.Jackson2ObjectMapperBuilder' (OnClassCondition)
+
+   JacksonAutoConfiguration.JacksonObjectMapperConfiguration#jacksonObjectMapper matched:
+      - @ConditionalOnMissingBean (types: com.fasterxml.jackson.databind.ObjectMapper; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonAutoConfiguration.ParameterNamesModuleConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.module.paramnames.ParameterNamesModule' (OnClassCondition)
+
+   JacksonAutoConfiguration.ParameterNamesModuleConfiguration#parameterNamesModule matched:
+      - @ConditionalOnMissingBean (types: com.fasterxml.jackson.module.paramnames.ParameterNamesModule; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration matched:
+      - @ConditionalOnClass found required class 'com.fasterxml.jackson.databind.ObjectMapper' (OnClassCondition)
+      - @ConditionalOnPreferredJsonMapper JACKSON no property was configured and Jackson is the default (OnPreferredJsonMapperCondition)
+      - @ConditionalOnBean (types: com.fasterxml.jackson.databind.ObjectMapper; SearchStrategy: all) found bean 'jacksonObjectMapper' (OnBeanCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2HttpMessageConverterConfiguration#mappingJackson2HttpMessageConverter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.http.converter.json.MappingJackson2HttpMessageConverter ignored: org.springframework.hateoas.server.mvc.TypeConstrainedMappingJackson2HttpMessageConverter,org.springframework.data.rest.webmvc.alps.AlpsJsonHttpMessageConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcClientAutoConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate; SearchStrategy: all) found a single bean 'namedParameterJdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.simple.JdbcClient; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JdbcTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.core.JdbcTemplate' (OnClassCondition)
+      - @ConditionalOnSingleCandidate (types: javax.sql.DataSource; SearchStrategy: all) found a single bean 'dataSource' (OnBeanCondition)
+
+   JdbcTemplateConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.jdbc.core.JdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactory matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#entityManagerFactoryBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.orm.jpa.EntityManagerFactoryBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#jpaVendorAdapter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.JpaVendorAdapter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration#transactionManager matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean,jakarta.persistence.EntityManagerFactory; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaBaseConfiguration.PersistenceManagedTypesConfiguration#persistenceManagedTypes matched:
+      - @ConditionalOnMissingBean (types: org.springframework.orm.jpa.persistenceunit.PersistenceManagedTypes; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JpaRepositoriesAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.jpa.repository.JpaRepository' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.data.jpa.repositories.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: javax.sql.DataSource; SearchStrategy: all) found bean 'dataSource'; @ConditionalOnMissingBean (types: org.springframework.data.jpa.repository.support.JpaRepositoryFactoryBean,org.springframework.data.jpa.repository.config.JpaRepositoryConfigExtension; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   JtaAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.transaction.Transaction' (OnClassCondition)
+      - @ConditionalOnBooleanProperty (spring.jta.enabled=true) matched (OnPropertyCondition)
+
+   LifecycleAutoConfiguration#defaultLifecycleProcessor matched:
+      - @ConditionalOnMissingBean (names: lifecycleProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.multipart.support.StandardServletMultipartResolver', 'jakarta.servlet.MultipartConfigElement' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnBooleanProperty (spring.servlet.multipart.enabled=true) matched (OnPropertyCondition)
+
+   MultipartAutoConfiguration#multipartConfigElement matched:
+      - @ConditionalOnMissingBean (types: jakarta.servlet.MultipartConfigElement; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   MultipartAutoConfiguration#multipartResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NamedParameterJdbcTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.jdbc.core.JdbcTemplate; SearchStrategy: all) found a single bean 'jdbcTemplate'; @ConditionalOnMissingBean (types: org.springframework.jdbc.core.namedparam.NamedParameterJdbcOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   NoOpCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.NoOpCacheConfiguration automatic cache type (CacheCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor' (OnClassCondition)
+
+   PersistenceExceptionTranslationAutoConfiguration#persistenceExceptionTranslationPostProcessor matched:
+      - @ConditionalOnBooleanProperty (spring.dao.exceptiontranslation.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.dao.annotation.PersistenceExceptionTranslationPostProcessor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   PropertyPlaceholderAutoConfiguration#propertySourcesPlaceholderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.context.support.PropertySourcesPlaceholderConfigurer; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.client.RestClient' (OnClassCondition)
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition.VirtualThreadsExecutorEnabled found non-matching nested conditions @ConditionalOnThreading did not find VIRTUAL; NestedCondition on NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition.NotReactiveWebApplication NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (NotReactiveWebApplicationOrVirtualThreadsExecutorEnabledCondition)
+
+   RestClientAutoConfiguration#httpMessageConvertersRestClientCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.HttpMessageConvertersRestClientCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.client.RestClient$Builder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientBuilderConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.RestClientBuilderConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestClientAutoConfiguration#restClientSsl matched:
+      - @ConditionalOnBean (types: org.springframework.boot.ssl.SslBundles; SearchStrategy: all) found bean 'sslBundleRegistry'; @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.web.client.RestClientSsl; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   RestTemplateAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.client.RestTemplate' (OnClassCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on NotReactiveWebApplicationCondition.ReactiveWebApplication did not find reactive web application classes (NotReactiveWebApplicationCondition)
+
+   RestTemplateAutoConfiguration#restTemplateBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.client.RestTemplateBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SecurityAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.authentication.DefaultAuthenticationEventPublisher' (OnClassCondition)
+
+   SecurityAutoConfiguration#authenticationEventPublisher matched:
+      - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationEventPublisher; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SecurityFilterAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.security.web.context.AbstractSecurityWebApplicationInitializer', 'org.springframework.security.config.http.SessionCreationPolicy' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   SecurityFilterAutoConfiguration#securityFilterChainRegistration matched:
+      - @ConditionalOnBean (names: springSecurityFilterChain; SearchStrategy: all) found bean 'springSecurityFilterChain' (OnBeanCondition)
+
+   ServletWebServerFactoryAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.ServletRequest' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   ServletWebServerFactoryAutoConfiguration.TomcatConfiguration matched:
+      - @ConditionalOnClass found required class 'org.apache.catalina.startup.Tomcat' (OnClassCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedTomcat matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.apache.catalina.startup.Tomcat', 'org.apache.coyote.UpgradeProtocol' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.boot.web.servlet.server.ServletWebServerFactory; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   SimpleCacheConfiguration matched:
+      - Cache org.springframework.boot.autoconfigure.cache.SimpleCacheConfiguration automatic cache type (CacheCondition)
+
+   SpringBootWebSecurityConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+
+   SpringDataWebAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PageableHandlerMethodArgumentResolver', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.PageableHandlerMethodArgumentResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration#pageableCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.PageableHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration#sortCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SortHandlerMethodArgumentResolverCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDataWebAutoConfiguration#springDataWebSettings matched:
+      - @ConditionalOnMissingBean (types: org.springframework.data.web.config.SpringDataWebSettings; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfigProperties matched:
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocConfiguration matched:
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+
+   SpringDocConfiguration#fileSupportConverter matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.FileSupportConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#globalOpenApiCustomizer matched:
+      - @ConditionalOnMissingBean (names: globalOpenApiCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#initExtraSchemas matched:
+      - @ConditionalOnProperty (springdoc.enable-extra-schemas) matched (OnPropertyCondition)
+
+   SpringDocConfiguration#methodParameterPojoExtractor matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.extractor.MethodParameterPojoExtractor; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#openAPIBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.OpenAPIService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#operationBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.OperationService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#parameterBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.GenericParameterService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#parameterObjectNamingStrategyCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.ParameterObjectNamingStrategyCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#polymorphicModelConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.polymorphic-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PolymorphicModelConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#requestBodyBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.RequestBodyService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#responseSupportConverter matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.ResponseSupportConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#schemaPropertyDeprecatingConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.deprecating-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.SchemaPropertyDeprecatingConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#schemaUtils matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.utils.SchemaUtils; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#securityParser matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.SecurityService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocAppInitializer matched:
+      - @ConditionalOnMissingBean (names: springDocAppInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.SpringDocCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springDocProviders matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringDocProviders; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration#springdocObjectMapperProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.ObjectMapperProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.QuerydslProvider matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.querydsl.binding.QuerydslBindingsFactory' (OnClassCondition)
+
+   SpringDocConfiguration.QuerydslProvider#queryDslQuerydslPredicateOperationCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.QuerydslPredicateOperationCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.SpringDocSpringDataWebPropertiesProvider matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.autoconfigure.data.web.SpringDataWebProperties' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocSpringDataWebPropertiesProvider#springDataWebPropertiesProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringDataWebPropertiesProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocConfiguration.WebConversionServiceConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.boot.autoconfigure.web.format.WebConversionService' (OnClassCondition)
+
+   SpringDocPageableConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.domain.Pageable' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocPageableConfiguration#dataRestDelegatingMethodParameterCustomizer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocPageableConfiguration#pageOpenAPIConverter matched:
+      - @ConditionalOnClass found required classes 'org.springframework.data.web.PagedModel', 'org.springframework.data.web.config.SpringDataWebSettings' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PageOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocPageableConfiguration#pageableOpenAPIConverter matched:
+      - @ConditionalOnProperty (springdoc.model-converters.pageable-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.PageableOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocSecurityConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.web.SecurityFilterChain' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnExpression (#{${springdoc.api-docs.enabled:true} and ${springdoc.enable-spring-security:true}}) resulted in true (OnExpressionCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocSecurityConfiguration.SpringSecurityLoginEndpointConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.servlet.Filter' (OnClassCondition)
+
+   SpringDocSortConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.data.domain.Sort' (OnClassCondition)
+      - @ConditionalOnWebApplication (required) found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocSortConfiguration#sortOpenAPIConverter matched:
+      - @ConditionalOnProperty (springdoc.sort-converter.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.core.converters.SortOpenAPIConverter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration matched:
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#openApiResource matched:
+      - @ConditionalOnExpression (#{(${springdoc.use-management-port:false} == false ) and ${springdoc.enable-default-api-docs:true}}) resulted in true (OnExpressionCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.api.OpenApiWebMvcResource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#requestBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.core.service.RequestService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#responseBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.service.GenericResponseService; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration#springWebProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringWebProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcRouterConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.web.servlet.function.RouterFunction' (OnClassCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcRouterConfiguration#routerFunctionProvider matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.core.providers.RouterFunctionWebMvcProvider; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SqlInitializationAutoConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.sql.init.enabled=true) matched (OnPropertyCondition)
+      - NoneNestedConditions 0 matched 1 did not; NestedCondition on SqlInitializationAutoConfiguration.SqlInitializationModeCondition.ModeIsNever @ConditionalOnProperty (spring.sql.init.mode=never) did not find property 'spring.sql.init.mode' (SqlInitializationAutoConfiguration.SqlInitializationModeCondition)
+
+   SslAutoConfiguration#sslBundleRegistry matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.ssl.SslBundleRegistry,org.springframework.boot.ssl.SslBundles; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig matched:
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SwaggerConfig#indexPageTransformer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerIndexTransformer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#springDocSwaggerInitializer matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (names: springDocSwaggerInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerConfigResource matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerConfigResource; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerResourceResolver matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerResourceResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerWebMvcConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerWebMvcConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerConfig#swaggerWelcome matched:
+      - @ConditionalOnProperty (springdoc.use-management-port=false) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springdoc.webmvc.ui.SwaggerWelcomeWebMvc; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   SwaggerUiConfigProperties matched:
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   SwaggerUiOAuthProperties matched:
+      - @ConditionalOnProperty (springdoc.swagger-ui.enabled) matched (OnPropertyCondition)
+      - @ConditionalOnBean (types: org.springdoc.core.configuration.SpringDocConfiguration; SearchStrategy: all) found bean 'org.springdoc.core.configuration.SpringDocConfiguration' (OnBeanCondition)
+
+   TaskExecutionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskExecutor' (OnClassCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.AsyncConfigurerConfiguration#applicationTaskExecutorAsyncConfigurer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.scheduling.annotation.AsyncConfigurer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration matched:
+      - AnyNestedCondition 1 matched 1 did not; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ModelCondition @ConditionalOnProperty (spring.task.execution.mode=force) did not find property 'spring.task.execution.mode'; NestedCondition on TaskExecutorConfigurations.OnExecutorCondition.ExecutorBeanCondition @ConditionalOnMissingBean (types: java.util.concurrent.Executor; SearchStrategy: all) did not find any beans (TaskExecutorConfigurations.OnExecutorCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutor matched:
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskExecutorConfigurations.ThreadPoolTaskExecutorBuilderConfiguration#threadPoolTaskExecutorBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskExecutorBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TaskSchedulingAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler' (OnClassCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+      - @ConditionalOnThreading found PLATFORM (OnThreadingCondition)
+
+   TaskSchedulingConfigurations.ThreadPoolTaskSchedulerBuilderConfiguration#threadPoolTaskSchedulerBuilder matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.task.ThreadPoolTaskSchedulerBuilder; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration matched:
+      - @ConditionalOnBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found bean 'transactionManager'; @ConditionalOnMissingBean (types: org.springframework.transaction.annotation.AbstractTransactionManagementConfiguration; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.CglibAutoProxyConfiguration matched:
+      - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=true) matched (OnPropertyCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration matched:
+      - @ConditionalOnSingleCandidate (types: org.springframework.transaction.PlatformTransactionManager; SearchStrategy: all) found a single bean 'transactionManager' (OnBeanCondition)
+
+   TransactionAutoConfiguration.TransactionTemplateConfiguration#transactionTemplate matched:
+      - @ConditionalOnMissingBean (types: org.springframework.transaction.support.TransactionOperations; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionManagerCustomizationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.transaction.PlatformTransactionManager' (OnClassCondition)
+
+   TransactionManagerCustomizationAutoConfiguration#platformTransactionManagerCustomizers matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.autoconfigure.transaction.TransactionManagerCustomizers; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration matched:
+      - @ConditionalOnClass found required class 'jakarta.validation.executable.ExecutableValidator' (OnClassCondition)
+      - @ConditionalOnResource found location classpath:META-INF/services/jakarta.validation.spi.ValidationProvider (OnResourceCondition)
+
+   ValidationAutoConfiguration#defaultValidator matched:
+      - @ConditionalOnMissingBean (types: jakarta.validation.Validator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ValidationAutoConfiguration#methodValidationPostProcessor matched:
+      - @ConditionalOnMissingBean (types: org.springframework.validation.beanvalidation.MethodValidationPostProcessor; SearchStrategy: current) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'org.springframework.web.servlet.DispatcherServlet', 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.config.annotation.WebMvcConfigurationSupport; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration#formContentFilter matched:
+      - @ConditionalOnBooleanProperty (spring.mvc.formcontent.filter.enabled=true) matched (OnPropertyCondition)
+      - @ConditionalOnMissingBean (types: org.springframework.web.filter.FormContentFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#flashMapManager matched:
+      - @ConditionalOnMissingBean (names: flashMapManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#localeResolver matched:
+      - @ConditionalOnMissingBean (names: localeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#themeResolver matched:
+      - @ConditionalOnMissingBean (names: themeResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.EnableWebMvcConfiguration#viewNameTranslator matched:
+      - @ConditionalOnMissingBean (names: viewNameTranslator; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.ResourceChainCustomizerConfiguration matched:
+      - @ConditionalOnEnabledResourceChain found class org.webjars.WebJarVersionLocator (OnEnabledResourceChainCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#defaultViewResolver matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.InternalResourceViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#requestContextFilter matched:
+      - @ConditionalOnMissingBean (types: org.springframework.web.context.request.RequestContextListener,org.springframework.web.filter.RequestContextFilter; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#viewResolver matched:
+      - @ConditionalOnBean (types: org.springframework.web.servlet.ViewResolver; SearchStrategy: all) found beans 'defaultViewResolver', 'beanNameViewResolver', 'mvcViewResolver'; @ConditionalOnMissingBean (names: viewResolver types: org.springframework.web.servlet.view.ContentNegotiatingViewResolver; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   WebSocketServletAutoConfiguration matched:
+      - @ConditionalOnClass found required classes 'jakarta.servlet.Servlet', 'jakarta.websocket.server.ServerContainer' (OnClassCondition)
+      - found 'session' scope (OnWebApplicationCondition)
+
+   WebSocketServletAutoConfiguration.TomcatWebSocketConfiguration matched:
+      - @ConditionalOnClass found required classes 'org.apache.catalina.startup.Tomcat', 'org.apache.tomcat.websocket.server.WsSci' (OnClassCondition)
+
+   WebSocketServletAutoConfiguration.TomcatWebSocketConfiguration#websocketServletWebServerCustomizer matched:
+      - @ConditionalOnMissingBean (names: websocketServletWebServerCustomizer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+
+Negative matches:
+-----------------
+
+   ActiveMQAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.ConnectionFactory' (OnClassCondition)
+
+   AopAutoConfiguration.AspectJAutoProxyingConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   AopAutoConfiguration.ClassProxyingConfiguration:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.aspectj.weaver.Advice' (OnClassCondition)
+
+   ArtemisAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.ConnectionFactory' (OnClassCondition)
+
+   BatchAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.batch.core.launch.JobLauncher' (OnClassCondition)
+
+   Cache2kCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.cache2k.Cache2kBuilder' (OnClassCondition)
+
+   CacheAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.cache.interceptor.CacheAspectSupport; SearchStrategy: all) did not find any beans of type org.springframework.cache.interceptor.CacheAspectSupport (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.cache.CacheManager' (OnClassCondition)
+
+   CacheAutoConfiguration.CacheManagerEntityManagerFactoryDependsOnPostProcessor:
+      Did not match:
+         - Ancestor org.springframework.boot.autoconfigure.cache.CacheAutoConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean' (OnClassCondition)
+
+   CaffeineCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.benmanes.caffeine.cache.Caffeine' (OnClassCondition)
+
+   CassandraAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   CassandraReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.cassandra.ReactiveSession' (OnClassCondition)
+
+   CassandraRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.datastax.oss.driver.api.core.CqlSession' (OnClassCondition)
+
+   org.springframework.boot.autoconfigure.http.client.reactive.ClientHttpConnectorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Mono' (OnClassCondition)
+
+   org.springframework.boot.autoconfigure.web.reactive.function.client.ClientHttpConnectorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   CodecsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   CouchbaseAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Bucket' (OnClassCondition)
+
+   CouchbaseReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Cluster' (OnClassCondition)
+
+   CouchbaseRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.couchbase.client.java.Bucket' (OnClassCondition)
+
+   DataSourceAutoConfiguration.EmbeddedDatabaseConfiguration:
+      Did not match:
+         - EmbeddedDataSource spring.datasource.url is set (DataSourceAutoConfiguration.EmbeddedDatabaseCondition)
+
+   DataSourceCheckpointRestoreConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.crac.Resource' (OnClassCondition)
+
+   DataSourceConfiguration.Dbcp2:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourceConfiguration.Generic:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.type) did not find property 'spring.datasource.type' (OnPropertyCondition)
+
+   DataSourceConfiguration.OracleUcp:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSourceImpl', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourceConfiguration.Tomcat:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceJmxConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.CommonsDbcp2PoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.commons.dbcp2.BasicDataSource' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.OracleUcpPoolDataSourceMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'oracle.ucp.jdbc.PoolDataSource', 'oracle.jdbc.OracleConnection' (OnClassCondition)
+
+   DataSourcePoolMetadataProvidersConfiguration.TomcatDataSourcePoolMetadataProviderConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.tomcat.jdbc.pool.DataSource' (OnClassCondition)
+
+   DataSourceTransactionManagerAutoConfiguration.JdbcTransactionManagerConfiguration#transactionManager:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.transaction.TransactionManager; SearchStrategy: all) found beans of type 'org.springframework.transaction.TransactionManager' transactionManager (OnBeanCondition)
+
+   DispatcherServletAutoConfiguration.DispatcherServletConfiguration#multipartResolver:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.web.multipart.MultipartResolver; SearchStrategy: all) did not find any beans of type org.springframework.web.multipart.MultipartResolver (OnBeanCondition)
+
+   ElasticsearchClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'co.elastic.clients.elasticsearch.ElasticsearchClient' (OnClassCondition)
+
+   ElasticsearchDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.elasticsearch.client.elc.ElasticsearchTemplate' (OnClassCondition)
+
+   ElasticsearchRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.elasticsearch.repository.ElasticsearchRepository' (OnClassCondition)
+
+   ElasticsearchRestClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.elasticsearch.client.RestClientBuilder' (OnClassCondition)
+
+   EmbeddedLdapAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.unboundid.ldap.listener.InMemoryDirectoryServer' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.JettyWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.eclipse.jetty.server.Server', 'org.eclipse.jetty.util.Loader', 'org.eclipse.jetty.ee10.webapp.WebAppContext' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.NettyWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.netty.http.server.HttpServer' (OnClassCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.TomcatWebServerFactoryCustomizerConfiguration#tomcatVirtualThreadsProtocolHandlerCustomizer:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   EmbeddedWebServerFactoryCustomizerAutoConfiguration.UndertowWebServerFactoryCustomizerConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.undertow.Undertow', 'org.xnio.SslClientAuthMode' (OnClassCondition)
+
+   ErrorWebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   FlywayAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.flywaydb.core.Flyway' (OnClassCondition)
+
+   FreeMarkerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'freemarker.template.Configuration' (OnClassCondition)
+
+   GraphQlAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlQueryByExampleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlQuerydslAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.querydsl.core.Query' (OnClassCondition)
+
+   GraphQlRSocketAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlReactiveQueryByExampleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlReactiveQuerydslAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.querydsl.core.Query' (OnClassCondition)
+
+   GraphQlWebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebFluxSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebMvcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GraphQlWebMvcSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   GroovyTemplateAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'groovy.text.markup.MarkupTemplateEngine' (OnClassCondition)
+
+   GsonAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   GsonHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.google.gson.Gson' (OnClassCondition)
+
+   H2ConsoleAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.h2.console.enabled=true) did not find property 'spring.h2.console.enabled' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.h2.server.web.JakartaWebServlet' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+
+   HazelcastAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HazelcastCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HazelcastJpaDependencyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.hazelcast.core.HazelcastInstance' (OnClassCondition)
+
+   HttpHandlerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.DispatcherHandler' (OnClassCondition)
+
+   HypermediaAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.hateoas.EntityModel' (OnClassCondition)
+
+   InfinispanCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.infinispan.spring.embedded.provider.SpringEmbeddedCacheManager' (OnClassCondition)
+
+   IntegrationAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.integration.config.EnableIntegration' (OnClassCondition)
+
+   JCacheCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'javax.cache.Caching' (OnClassCondition)
+
+   JacksonHttpMessageConvertersConfiguration.MappingJackson2XmlHttpMessageConverterConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.dataformat.xml.XmlMapper' (OnClassCondition)
+
+   JdbcRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.jdbc.repository.config.AbstractJdbcConfiguration' (OnClassCondition)
+
+   JerseyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.glassfish.jersey.server.spring.SpringComponentProvider' (OnClassCondition)
+
+   JmsAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.jms.Message' (OnClassCondition)
+
+   JmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jmx.enabled=true) did not find property 'spring.jmx.enabled' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jmx.export.MBeanExporter' (OnClassCondition)
+
+   JndiConnectionFactoryAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.jms.core.JmsTemplate' (OnClassCondition)
+
+   JndiDataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (spring.datasource.jndi-name) did not find property 'spring.datasource.jndi-name' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+   JndiJtaConfiguration:
+      Did not match:
+         - @ConditionalOnJndi JNDI environment is not available (OnJndiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.transaction.jta.JtaTransactionManager' (OnClassCondition)
+
+   JooqAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.jooq.DSLContext' (OnClassCondition)
+
+   JpaBaseConfiguration.JpaWebConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.jpa.open-in-view=true) found different value in property 'spring.jpa.open-in-view' (OnPropertyCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.web.servlet.config.annotation.WebMvcConfigurer' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+
+   JpaRepositoriesAutoConfiguration#entityManagerFactoryBootstrapExecutorCustomizer:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.LazyBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=lazy) did not find property 'spring.data.jpa.repositories.bootstrap-mode'; NestedCondition on JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition.DeferredBootstrapMode @ConditionalOnProperty (spring.data.jpa.repositories.bootstrap-mode=deferred) did not find property 'spring.data.jpa.repositories.bootstrap-mode' (JpaRepositoriesAutoConfiguration.BootstrapExecutorCondition)
+
+   JsonbAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   JsonbHttpMessageConvertersConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.json.bind.Jsonb' (OnClassCondition)
+
+   KafkaAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.kafka.core.KafkaTemplate' (OnClassCondition)
+
+   LdapAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.ldap.core.ContextSource' (OnClassCondition)
+
+   LdapRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.ldap.repository.LdapRepository' (OnClassCondition)
+
+   LiquibaseAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'liquibase.change.DatabaseChange' (OnClassCondition)
+
+   MailSenderAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'jakarta.mail.internet.MimeMessage' (OnClassCondition)
+
+   MailSenderValidatorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnSingleCandidate did not find required type 'org.springframework.mail.javamail.JavaMailSenderImpl' (OnBeanCondition)
+
+   MessageSourceAutoConfiguration:
+      Did not match:
+         - ResourceBundle did not find bundle with basename messages (MessageSourceAutoConfiguration.ResourceBundleCondition)
+
+   MongoAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MongoDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.reactivestreams.client.MongoClient' (OnClassCondition)
+
+   MongoRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.mongodb.client.MongoClient' (OnClassCondition)
+
+   MultipleOpenApiSupportConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on MultipleOpenApiSupportCondition.OnActuatorDifferentPort @ConditionalOnProperty (springdoc.show-actuator) did not find property 'springdoc.show-actuator'; NestedCondition on MultipleOpenApiSupportCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 3 did not; NestedCondition on MultipleOpenApiGroupsCondition.OnListGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupConfigProperty @ConditionalOnProperty (springdoc.group-configs[0].group) did not find property 'springdoc.group-configs[0].group'; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi (MultipleOpenApiSupportCondition)
+      Matched:
+         - found 'session' scope (OnWebApplicationCondition)
+         - @ConditionalOnProperty (springdoc.api-docs.enabled) matched (OnPropertyCondition)
+
+   MultipleOpenApiSupportConfiguration.SpringDocWebMvcActuatorDifferentConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.endpoint.web.servlet.WebMvcEndpointHandlerMapping' (OnClassCondition)
+         - Ancestor org.springdoc.webmvc.core.configuration.MultipleOpenApiSupportConfiguration did not match (ConditionEvaluationReport.AncestorsMatchedCondition)
+
+   MustacheAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.samskivert.mustache.Mustache' (OnClassCondition)
+
+   Neo4jAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jReactiveDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jReactiveRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   Neo4jRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.neo4j.driver.Driver' (OnClassCondition)
+
+   NettyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.netty.util.NettyRuntime' (OnClassCondition)
+
+   OAuth2AuthorizationServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.authorization.OAuth2Authorization' (OnClassCondition)
+
+   OAuth2AuthorizationServerJwtAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.nimbusds.jose.jwk.source.JWKSource' (OnClassCondition)
+
+   OAuth2ClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.client.registration.ClientRegistration' (OnClassCondition)
+
+   OAuth2ClientWebSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.client.web.OAuth2AuthorizedClientRepository' (OnClassCondition)
+
+   OAuth2ResourceServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.resource.authentication.BearerTokenAuthenticationToken' (OnClassCondition)
+
+   ProjectInfoAutoConfiguration#buildProperties:
+      Did not match:
+         - @ConditionalOnResource did not find resource '${spring.info.build.location:classpath:META-INF/build-info.properties}' (OnResourceCondition)
+
+   ProjectInfoAutoConfiguration#gitProperties:
+      Did not match:
+         - GitResource did not find git info at classpath:git.properties (ProjectInfoAutoConfiguration.GitResourceAvailableCondition)
+
+   PulsarAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.pulsar.client.api.PulsarClient' (OnClassCondition)
+
+   PulsarReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.apache.pulsar.client.api.PulsarClient' (OnClassCondition)
+
+   QuartzAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.quartz.Scheduler' (OnClassCondition)
+
+   R2dbcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.r2dbc.spi.ConnectionFactory' (OnClassCondition)
+
+   R2dbcDataAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.r2dbc.core.R2dbcEntityTemplate' (OnClassCondition)
+
+   R2dbcInitializationConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.r2dbc.spi.ConnectionFactory', 'org.springframework.r2dbc.connection.init.DatabasePopulator' (OnClassCondition)
+
+   R2dbcProxyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.r2dbc.proxy.ProxyConnectionFactory' (OnClassCondition)
+
+   R2dbcRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.r2dbc.spi.ConnectionFactory' (OnClassCondition)
+
+   R2dbcTransactionManagerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.r2dbc.connection.R2dbcTransactionManager' (OnClassCondition)
+
+   RSocketGraphQlClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'graphql.GraphQL' (OnClassCondition)
+
+   RSocketMessagingAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.RSocket' (OnClassCondition)
+
+   RSocketRequesterAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.RSocket' (OnClassCondition)
+
+   RSocketSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.rsocket.core.SecuritySocketAcceptorInterceptor' (OnClassCondition)
+
+   RSocketServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.rsocket.core.RSocketServer' (OnClassCondition)
+
+   RSocketStrategiesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.netty.buffer.PooledByteBufAllocator' (OnClassCondition)
+
+   RabbitAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.rabbitmq.client.Channel' (OnClassCondition)
+
+   ReactiveElasticsearchClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'co.elastic.clients.transport.ElasticsearchTransport' (OnClassCondition)
+
+   ReactiveElasticsearchRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Mono' (OnClassCondition)
+
+   ReactiveMultipartAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   ReactiveOAuth2ClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   ReactiveOAuth2ClientWebSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   ReactiveOAuth2ResourceServerAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   ReactiveSecurityAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   ReactiveUserDetailsServiceAutoConfiguration:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.ReactiveWebApplicationCondition did not find reactive web application classes; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication.RSocketSecurityEnabledCondition @ConditionalOnBean (types: org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler; SearchStrategy: all) did not find any beans of type org.springframework.messaging.rsocket.annotation.support.RSocketMessageHandler (ReactiveUserDetailsServiceAutoConfiguration.RSocketEnabledOrReactiveWebApplication)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.ReactiveAuthenticationManager' (OnClassCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.ReactiveOpaqueTokenIntrospector' (ReactiveUserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured)
+
+   ReactiveWebServerFactoryAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   ReactorAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Hooks' (OnClassCondition)
+
+   RedisAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.core.RedisOperations' (OnClassCondition)
+
+   RedisCacheConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.connection.RedisConnectionFactory' (OnClassCondition)
+
+   RedisReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   RedisRepositoriesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.redis.repository.configuration.EnableRedisRepositories' (OnClassCondition)
+
+   RepositoryRestMvcAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.webmvc.config.RepositoryRestMvcConfiguration' (OnClassCondition)
+
+   Saml2RelyingPartyAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (OnClassCondition)
+
+   SecurityDataConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.data.repository.query.SecurityEvaluationContextExtension' (OnClassCondition)
+
+   SendGridAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.sendgrid.SendGrid' (OnClassCondition)
+
+   ServletWebServerFactoryAutoConfiguration.ForwardedHeaderFilterConfiguration:
+      Did not match:
+         - @ConditionalOnProperty (server.forward-headers-strategy=framework) did not find property 'server.forward-headers-strategy' (OnPropertyCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedJetty:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'org.eclipse.jetty.server.Server', 'org.eclipse.jetty.util.Loader', 'org.eclipse.jetty.ee10.webapp.WebAppContext' (OnClassCondition)
+
+   ServletWebServerFactoryConfiguration.EmbeddedUndertow:
+      Did not match:
+         - @ConditionalOnClass did not find required classes 'io.undertow.Undertow', 'org.xnio.SslClientAuthMode' (OnClassCondition)
+
+   SessionAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.session.Session' (OnClassCondition)
+
+   SpringApplicationAdminJmxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.application.admin.enabled=true) did not find property 'spring.application.admin.enabled' (OnPropertyCondition)
+
+   SpringBootWebSecurityConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+   SpringBootWebSecurityConfiguration.WebSecurityEnablerConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+
+   SpringDocConfiguration#oas31ModelConverter:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.explicit-object-schema=true) did not find property 'springdoc.explicit-object-schema' (OnPropertyCondition)
+
+   SpringDocConfiguration#propertiesResolverForSchema:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.api-docs.resolve-schema-properties) did not find property 'springdoc.api-docs.resolve-schema-properties' (OnPropertyCondition)
+
+   SpringDocConfiguration#propertyCustomizingConverter:
+      Did not match:
+         - @ConditionalOnBean (types: org.springdoc.core.customizers.PropertyCustomizer; SearchStrategy: all) did not find any beans of type org.springdoc.core.customizers.PropertyCustomizer (OnBeanCondition)
+
+   SpringDocConfiguration#springdocBeanFactoryPostProcessor:
+      Did not match:
+         - AnyNestedCondition 0 matched 2 did not; NestedCondition on CacheOrGroupedOpenApiCondition.OnCacheDisabled found non-matching nested conditions @ConditionalOnProperty (springdoc.cache.disabled) did not find property 'springdoc.cache.disabled'; NestedCondition on CacheOrGroupedOpenApiCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 2 did not; NestedCondition on MultipleOpenApiSupportCondition.OnActuatorDifferentPort @ConditionalOnProperty (springdoc.show-actuator) did not find property 'springdoc.show-actuator'; NestedCondition on MultipleOpenApiSupportCondition.OnMultipleOpenApiSupportCondition AnyNestedCondition 0 matched 3 did not; NestedCondition on MultipleOpenApiGroupsCondition.OnListGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupConfigProperty @ConditionalOnProperty (springdoc.group-configs[0].group) did not find property 'springdoc.group-configs[0].group'; NestedCondition on MultipleOpenApiGroupsCondition.OnGroupedOpenApiBean @ConditionalOnBean (types: org.springdoc.core.models.GroupedOpenApi; SearchStrategy: all) did not find any beans of type org.springdoc.core.models.GroupedOpenApi (CacheOrGroupedOpenApiCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.boot.context.properties.bind.BindResult' (OnClassCondition)
+
+   SpringDocConfiguration#springdocBeanFactoryPostProcessor2:
+      Did not match:
+         - @ConditionalOnMissingClass found unwanted class 'org.springframework.boot.context.properties.bind.BindResult' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocActuatorConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.autoconfigure.endpoint.web.WebEndpointProperties' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocRepositoryRestConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.core.config.RepositoryRestConfiguration' (OnClassCondition)
+
+   SpringDocConfiguration.SpringDocWebFluxSupportConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Flux' (OnClassCondition)
+
+   SpringDocDataRestConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.data.rest.core.config.RepositoryRestConfiguration' (OnClassCondition)
+
+   SpringDocFunctionCatalogConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.cloud.function.web.function.FunctionEndpointInitializer' (OnClassCondition)
+
+   SpringDocGroovyConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'groovy.lang.MetaClass' (OnClassCondition)
+
+   SpringDocHateoasConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.hateoas.server.LinkRelationProvider' (OnClassCondition)
+
+   SpringDocJacksonKotlinModuleConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.fasterxml.jackson.module.kotlin.KotlinModule' (OnClassCondition)
+
+   SpringDocJavadocConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'com.github.therapi.runtimejavadoc.CommentFormatter' (OnClassCondition)
+
+   SpringDocKotlinConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'kotlin.coroutines.Continuation' (OnClassCondition)
+
+   SpringDocKotlinxConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'kotlinx.coroutines.flow.Flow' (OnClassCondition)
+
+   SpringDocSecurityConfiguration.SpringDocSecurityOAuth2ClientConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.client.annotation.RegisteredOAuth2AuthorizedClient' (OnClassCondition)
+
+   SpringDocSecurityConfiguration.SpringDocSecurityOAuth2Configuration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.security.oauth2.server.authorization.OAuth2AuthorizationService' (OnClassCondition)
+
+   SpringDocSecurityConfiguration.SpringSecurityLoginEndpointConfiguration#springSecurityLoginEndpointCustomizer:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.show-login-endpoint) did not find property 'springdoc.show-login-endpoint' (OnPropertyCondition)
+
+   SpringDocSortConfiguration#dataRestDelegatingMethodParameterCustomizer:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer; SearchStrategy: all) found beans of type 'org.springdoc.core.customizers.DataRestDelegatingMethodParameterCustomizer' dataRestDelegatingMethodParameterCustomizer (OnBeanCondition)
+
+   SpringDocWebMvcConfiguration.SpringDocWebMvcActuatorConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.endpoint.web.servlet.WebMvcEndpointHandlerMapping' (OnClassCondition)
+
+   SwaggerConfig#springWebProvider:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springdoc.core.providers.SpringWebProvider; SearchStrategy: all) found beans of type 'org.springdoc.core.providers.SpringWebProvider' springWebProvider (OnBeanCondition)
+
+   SwaggerConfig#swaggerUiHome:
+      Did not match:
+         - @ConditionalOnProperty (springdoc.swagger-ui.use-root-path=true) did not find property 'springdoc.swagger-ui.use-root-path' (OnPropertyCondition)
+
+   SwaggerConfig.SwaggerActuatorWelcomeConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.boot.actuate.endpoint.web.servlet.WebMvcEndpointHandlerMapping' (OnClassCondition)
+
+   TaskExecutorConfigurations.SimpleAsyncTaskExecutorBuilderConfiguration#simpleAsyncTaskExecutorBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskExecutorBuilder' simpleAsyncTaskExecutorBuilder (OnBeanCondition)
+
+   TaskExecutorConfigurations.TaskExecutorConfiguration#applicationTaskExecutorVirtualThreads:
+      Did not match:
+         - @ConditionalOnThreading did not find VIRTUAL (OnThreadingCondition)
+
+   TaskSchedulingAutoConfiguration#scheduledBeanLazyInitializationExcludeFilter:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.context.annotation.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.context.annotation.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   TaskSchedulingConfigurations.SimpleAsyncTaskSchedulerBuilderConfiguration#simpleAsyncTaskSchedulerBuilderVirtualThreads:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder; SearchStrategy: all) found beans of type 'org.springframework.boot.task.SimpleAsyncTaskSchedulerBuilder' simpleAsyncTaskSchedulerBuilder (OnBeanCondition)
+
+   TaskSchedulingConfigurations.TaskSchedulerConfiguration:
+      Did not match:
+         - @ConditionalOnBean (names: org.springframework.context.annotation.internalScheduledAnnotationProcessor; SearchStrategy: all) did not find any beans named org.springframework.context.annotation.internalScheduledAnnotationProcessor (OnBeanCondition)
+
+   ThymeleafAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.thymeleaf.spring6.SpringTemplateEngine' (OnClassCondition)
+
+   TransactionAutoConfiguration#transactionalOperator:
+      Did not match:
+         - @ConditionalOnSingleCandidate (types: org.springframework.transaction.ReactiveTransactionManager; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   TransactionAutoConfiguration.AspectJTransactionManagementConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.transaction.aspectj.AbstractTransactionAspect; SearchStrategy: all) did not find any beans of type org.springframework.transaction.aspectj.AbstractTransactionAspect (OnBeanCondition)
+
+   TransactionAutoConfiguration.EnableTransactionManagementConfiguration.JdkDynamicAutoProxyConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.aop.proxy-target-class=false) did not find property 'spring.aop.proxy-target-class' (OnPropertyCondition)
+
+   UserDetailsServiceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.security.authentication.AuthenticationManager,org.springframework.security.authentication.AuthenticationProvider,org.springframework.security.core.userdetails.UserDetailsService,org.springframework.security.authentication.AuthenticationManagerResolver,org.springframework.security.oauth2.jwt.JwtDecoder; SearchStrategy: all) found beans of type 'org.springframework.security.authentication.AuthenticationManager' authenticationManager and found beans of type 'org.springframework.security.core.userdetails.UserDetailsService' userDetailsServiceImpl and found beans of type 'org.springframework.security.authentication.AuthenticationProvider' authenticationProvider (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.authentication.AuthenticationManager' (OnClassCondition)
+         - found 'session' scope (OnWebApplicationCondition)
+         - AnyNestedCondition 1 matched 2 did not; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.PasswordConfigured @ConditionalOnProperty (spring.security.user.password) did not find property 'spring.security.user.password'; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.NameConfigured @ConditionalOnProperty (spring.security.user.name) did not find property 'spring.security.user.name'; NestedCondition on UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured.MissingAlternative @ConditionalOnMissingClass did not find unwanted classes 'org.springframework.security.oauth2.client.registration.ClientRegistrationRepository', 'org.springframework.security.oauth2.server.resource.introspection.OpaqueTokenIntrospector', 'org.springframework.security.saml2.provider.service.registration.RelyingPartyRegistrationRepository' (UserDetailsServiceAutoConfiguration.MissingAlternativeOrUserPropertiesConfigured)
+
+   WebClientAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.function.client.WebClient' (OnClassCondition)
+
+   WebFluxAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.reactive.config.WebFluxConfigurer' (OnClassCondition)
+
+   WebMvcAutoConfiguration#hiddenHttpMethodFilter:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.hiddenmethod.filter.enabled=true) did not find property 'spring.mvc.hiddenmethod.filter.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.ProblemDetailsErrorHandlingConfiguration:
+      Did not match:
+         - @ConditionalOnBooleanProperty (spring.mvc.problemdetails.enabled=true) did not find property 'spring.mvc.problemdetails.enabled' (OnPropertyCondition)
+
+   WebMvcAutoConfiguration.WebMvcAutoConfigurationAdapter#beanNameViewResolver:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.springframework.web.servlet.view.BeanNameViewResolver; SearchStrategy: all) found beans of type 'org.springframework.web.servlet.view.BeanNameViewResolver' beanNameViewResolver (OnBeanCondition)
+
+   WebServiceTemplateAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.oxm.Marshaller' (OnClassCondition)
+
+   WebServicesAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.ws.transport.http.MessageDispatcherServlet' (OnClassCondition)
+
+   WebSessionIdResolverAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'reactor.core.publisher.Mono' (OnClassCondition)
+
+   WebSocketMessagingAutoConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.springframework.web.socket.config.annotation.DelegatingWebSocketMessageBrokerConfiguration' (OnClassCondition)
+
+   WebSocketReactiveAutoConfiguration:
+      Did not match:
+         - @ConditionalOnWebApplication did not find reactive web application classes (OnWebApplicationCondition)
+
+   WebSocketServletAutoConfiguration.JettyWebSocketConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'org.eclipse.jetty.ee10.websocket.jakarta.server.config.JakartaWebSocketServletContainerInitializer' (OnClassCondition)
+
+   WebSocketServletAutoConfiguration.UndertowWebSocketConfiguration:
+      Did not match:
+         - @ConditionalOnClass did not find required class 'io.undertow.websockets.jsr.Bootstrap' (OnClassCondition)
+
+   XADataSourceAutoConfiguration:
+      Did not match:
+         - @ConditionalOnBean (types: org.springframework.boot.jdbc.XADataSourceWrapper; SearchStrategy: all) did not find any beans of type org.springframework.boot.jdbc.XADataSourceWrapper (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required classes 'javax.sql.DataSource', 'jakarta.transaction.TransactionManager', 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseType' (OnClassCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration
+
+    org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration
+
+    org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration
+
+    org.springdoc.core.configuration.SpringDocSpecPropertiesConfiguration
+
+    org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration
+
+    org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration
+
+
+
+04:32:14.435 INFO  c.g.prestavice.PrestaviceApplication - Started PrestaviceApplication in 125.993 seconds (process running for 137.581)
+04:32:14.447 DEBUG o.s.b.a.ApplicationAvailabilityBean - Application availability state LivenessState changed to CORRECT
+04:32:15.895 INFO  com.galand.prestavice.DataSeeder - Seed: 10 professions créées
+04:32:16.127 INFO  com.galand.prestavice.DataSeeder - Seed: 12 villes créées
+04:32:16.132 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /v3/api-docs endpoint is enabled by default. To disable it in production, set the property 'springdoc.api-docs.enabled=false'
+04:32:16.132 WARN  o.s.c.events.SpringDocAppInitializer - SpringDoc /swagger-ui.html endpoint is enabled by default. To disable it in production, set the property 'springdoc.swagger-ui.enabled=false'
+04:32:16.135 DEBUG o.s.b.a.ApplicationAvailabilityBean - Application availability state ReadinessState changed to ACCEPTING_TRAFFIC
+10:16:30.278 WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=5h33m34s189ms479µs900ns).

@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: prestavice
+
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/easyjob?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC&createDatabaseIfNotExist=true}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: ${DB_USER:easyjob}
+    password: ${DB_PASSWORD:easyjob}
+    hikari:
+      maximum-pool-size: 10
+
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    open-in-view: false
+    show-sql: false
+
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 20MB
+
+server:
+  port: ${SERVER_PORT:8081}
+
+logging:
+  level:
+    root: INFO
+    org.springframework: INFO
+    org.hibernate.SQL: ${SQL_LOG:INFO}
+  pattern:
+    console: "%clr(%d{HH:mm:ss.SSS}){cyan} %clr(%-5level){yellow} %clr(%logger{36}){green} - %msg%n"
+
+security:
+  jwt:
+    # A definir obligatoirement via variable d'environnement JWT_SECRET en production
+    # (chaine aleatoire >= 32 caracteres). Valeur par defaut = dev uniquement.
+    secret-key: ${JWT_SECRET:dev-only-secret-key-change-me-in-production-please-1234567890}
+    expiration-time: ${JWT_EXPIRATION:604800000} # 7 jours par defaut
+
+app:
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173,http://127.0.0.1:5173}

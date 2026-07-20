@@ -1,0 +1,26 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< com.galand:prestavice >------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.11:run (default-cli) > test-compile @ prestavice >>>
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/spring-context/6.2.16/spring-context-6.2.16.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  26.714 s
+[INFO] Finished at: 2026-07-14T04:14:31+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project prestavice: Could not resolve dependencies for project com.galand:prestavice:jar:0.0.1-SNAPSHOT
+[ERROR] dependency: org.springframework:spring-context:jar:6.2.16 (compile)
+[ERROR] 	Could not transfer artifact org.springframework:spring-context:jar:6.2.16 from/to central (https://repo.maven.apache.org/maven2): (certificate_unknown) PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException
