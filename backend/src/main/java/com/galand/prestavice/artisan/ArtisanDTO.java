@@ -5,6 +5,7 @@ import lombok.Builder;
 import lombok.Data;
 
 import java.util.List;
+import java.time.LocalDateTime;
 
 @Data
 @Builder
@@ -44,6 +45,23 @@ public class ArtisanDTO {
     private List<String> certifications;
     private List<String> businessPhotos;
     private String verificationStatus;
+    private String verificationLevel;
+    private List<String> verificationDocuments;
+    private String identityDocumentType;
+    private String identityDocumentRef;
+    private boolean phoneVerified;
+    private boolean identityVerified;
+    private boolean selfieVerified;
+    private boolean addressVerified;
+    private boolean qualificationVerified;
+    private boolean referencesVerified;
+    private int riskScore;
+    private String adminReviewNote;
+    private LocalDateTime submittedForVerificationAt;
+    private LocalDateTime reviewedAt;
+    private LocalDateTime suspendedUntil;
+    private String suspensionReason;
+    private boolean suspended;
 
     private boolean certified;
     private String level;          // Apprenti / Compagnon / Maître — calculé par la plateforme, jamais choisi par l'artisan

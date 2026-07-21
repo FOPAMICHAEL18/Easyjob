@@ -1,6 +1,7 @@
 import { NavLink, useNavigate } from 'react-router-dom'
 import { Icon } from './Icon.jsx'
 import { useApp } from './AppContext.jsx'
+import BrandLogo from './BrandLogo.jsx'
 
 const NAV_LINKS_CLIENT = [
   { to: '/accueil', label: 'Accueil' },
@@ -43,10 +44,7 @@ export function Header() {
     <header className="sticky top-0 z-40 bg-white border-b border-surface-200">
       <div className="max-w-content mx-auto w-full h-16 flex items-center gap-4 px-4 lg:px-8">
         <button onClick={() => navigate(homeRoute)} className="flex items-center gap-2 flex-shrink-0" aria-label="EasyJob accueil">
-          <span className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-            <Icon name="wrench" size={16} className="text-white" />
-          </span>
-          <span className="font-extrabold text-lg text-ink-900 tracking-tight">EasyJob</span>
+          <BrandLogo markSize={32} className="text-lg" />
         </button>
 
         <nav className="hidden lg:flex items-center gap-1 flex-shrink-0">

@@ -18,7 +18,8 @@ export default function ProtectedRoute({ children, requireRole }) {
   }
 
   if (requireRole && role !== requireRole) {
-    return <Navigate to={role === 'artisan' ? '/dashboard-artisan' : '/accueil'} replace />
+    const fallback = role === 'admin' ? '/admin/securite' : role === 'artisan' ? '/dashboard-artisan' : '/accueil'
+    return <Navigate to={fallback} replace />
   }
 
   return children

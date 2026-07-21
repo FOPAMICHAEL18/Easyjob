@@ -1,5 +1,5 @@
 import { Icon } from './Icon.jsx'
-import { BADGE_LABELS } from './data.js'
+import { BADGE_LABELS, VERIFICATION_LEVELS } from './data.js'
 
 export function Badge({ type }) {
   const cfg = BADGE_LABELS[type]
@@ -16,6 +16,17 @@ export function Badge({ type }) {
       {type === 'verifie' && <Icon name="check" size={12} />}
       {type === 'populaire' && <Icon name="heart" size={12} />}
       {cfg.label}
+    </span>
+  )
+}
+
+export function VerificationBadge({ level, status, compact = false }) {
+  const key = level || (status === 'VERIFIE' ? 'IDENTITE_VERIFIEE' : 'NON_VERIFIE')
+  const cfg = VERIFICATION_LEVELS[key] || VERIFICATION_LEVELS.NON_VERIFIE
+  return (
+    <span className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-pill text-xs font-bold ${cfg.cls}`} title={cfg.desc}>
+      <Icon name={key === 'SUSPENDU' ? 'alert' : 'shield'} size={13} />
+      {compact ? cfg.short : cfg.label}
     </span>
   )
 }

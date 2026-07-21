@@ -4,7 +4,7 @@ import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
 import { OSM_TILE_URL, OSM_ATTRIBUTION } from './leafletSetup.js'
 import { PageLayout } from './Layout.jsx'
 import { Icon } from './Icon.jsx'
-import { Badge, StarRating } from './UI.jsx'
+import { Badge, StarRating, VerificationBadge } from './UI.jsx'
 import { Avatar, ImageBox } from './ImageBox.jsx'
 import { useApp } from './AppContext.jsx'
 import { api } from './api.js'
@@ -24,6 +24,7 @@ export default function ExplorerPage() {
   const [minRating, setMinRating] = useState(0)
   const [onlyCertifie, setOnlyCertifie] = useState(false)
   const [ville, setVille] = useState('')
+  const [quartier, setQuartier] = useState('')
   const [view, setView] = useState('liste') // 'liste' | 'carte'
 
   const [myLocation, setMyLocation] = useState(null)
@@ -40,13 +41,13 @@ export default function ExplorerPage() {
     setLoading(true)
     const searchParams = myLocation
       ? { lat: myLocation.lat, lng: myLocation.lng, radiusKm, professionId: selectedProf?.id, size: 60 }
-      : { professionId: selectedProf?.id, townId: selectedTown?.id, size: 60 }
+      : { professionId: selectedProf?.id, townId: selectedTown?.id, quartier, size: 60 }
 
     api.getArtisans(searchParams)
       .then(page => setArtisans(page?.content || []))
       .catch(() => setArtisans([]))
       .finally(() => setLoading(false))
-  }, [selectedProf?.id, selectedTown?.id, myLocation, radiusKm])
+  }, [selectedProf?.id, selectedTown?.id, quartier, myLocation, radiusKm])
 
   useEffect(() => { fetchArtisans() }, [fetchArtisans])
 
@@ -62,6 +63,7 @@ export default function ExplorerPage() {
         setMyLocation({ lat: pos.coords.latitude, lng: pos.coords.longitude })
         setSort('distance')
         setVille('')
+        setQuartier('')
         setLocating(false)
       },
       () => {
@@ -123,6 +125,17 @@ export default function ExplorerPage() {
           {towns.map(t => <option key={t.id} value={t.name}>{t.name}</option>)}
         </select>
         {myLocation && <p className="text-xs text-ink-400 mt-1">Ignoré pendant "Près de moi"</p>}
+      </div>
+      <div>
+        <p className="text-xs font-semibold text-ink-600 mb-2">Quartier</p>
+        <input
+          value={quartier}
+          disabled={!!myLocation}
+          onChange={e => setQuartier(e.target.value)}
+          placeholder="Akwa, Bonapriso, Mvan..."
+          className="w-full bg-white border border-surface-200 rounded-control px-3 py-2 text-sm text-ink-900 disabled:opacity-50"
+        />
+        <p className="text-xs text-ink-400 mt-1">{myLocation ? 'Ignoré pendant "Près de moi"' : 'Utile si le client cherche autour de son quartier.'}</p>
       </div>
       {myLocation && (
         <div>
@@ -207,7 +220,7 @@ export default function ExplorerPage() {
       <div className="px-4 lg:px-8 py-3 flex items-center justify-between border-b border-surface-200 bg-white">
         <button onClick={() => setShowFilters(s => !s)} className="lg:hidden flex items-center gap-1.5 text-sm font-semibold text-ink-900">
           <Icon name="sliders" size={16} />
-          Filtres {(minRating > 0 || onlyCertifie || ville) && <span className="w-1.5 h-1.5 rounded-full bg-secondary" />}
+          Filtres {(minRating > 0 || onlyCertifie || ville || quartier) && <span className="w-1.5 h-1.5 rounded-full bg-secondary" />}
         </button>
         <span className="hidden lg:block text-sm text-ink-400">{results.length} prestataire{results.length > 1 ? 's' : ''} trouvé{results.length > 1 ? 's' : ''}</span>
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
@@ -318,6 +331,7 @@ export default function ExplorerPage() {
                       <span className="text-xs text-ink-400">{a.town}{a.quartier ? ` · ${a.quartier}` : ''}</span>
                     </div>
                     <div className="flex items-center gap-1.5 mt-2.5 flex-wrap">
+                      <VerificationBadge level={a.verificationLevel} compact />
                       {a.badges?.slice(1).map(b => <Badge key={b} type={b} />)}
                       <span className="text-xs text-ink-400">· {a.completedJobs} missions</span>
                     </div>

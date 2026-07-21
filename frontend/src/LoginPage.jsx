@@ -23,7 +23,7 @@ export default function LoginPage() {
     try {
       const user = await login(email, password)
       pushToast('Connexion réussie', 'success')
-      navigate(user.role === 'artisan' ? '/dashboard-artisan' : '/accueil', { replace: true })
+      navigate(user.role === 'admin' ? '/admin/securite' : user.role === 'artisan' ? '/dashboard-artisan' : '/accueil', { replace: true })
     } catch (err) {
       pushToast(err.message || 'Email ou mot de passe incorrect', 'warning')
     } finally {

@@ -4,10 +4,10 @@ import { MapContainer, TileLayer, Marker } from 'react-leaflet'
 import { OSM_TILE_URL, OSM_ATTRIBUTION } from './leafletSetup.js'
 import { SubPageHeader } from './Layout.jsx'
 import { Icon } from './Icon.jsx'
-import { Badge, StarRating, WhatsAppButton, GhostButton } from './UI.jsx'
+import { Badge, StarRating, WhatsAppButton, GhostButton, VerificationBadge } from './UI.jsx'
 import { Avatar, ImageBox } from './ImageBox.jsx'
 import { TrustScore } from './TrustScore.jsx'
-import { LEVEL_INFO } from './data.js'
+import { LEVEL_INFO, VERIFICATION_LEVELS } from './data.js'
 import { useApp } from './AppContext.jsx'
 import { api } from './api.js'
 import { artisanAvatar, artisanCover } from './artisanImages.js'
@@ -48,6 +48,7 @@ export default function ArtisanProfilePage() {
   const isFav = favoris.includes(artisan.id)
   const fullName = `${artisan.firstname} ${artisan.lastname}`
   const waMessage = `Bonjour ${artisan.firstname}, je vous ai trouvé sur EasyJob pour un service de ${(artisan.profession || '').toLowerCase()}. Êtes-vous disponible ?`
+  const verification = VERIFICATION_LEVELS[artisan.verificationLevel] || VERIFICATION_LEVELS.NON_VERIFIE
 
   const handleShare = async () => {
     const url = `${window.location.origin}/artisan/${artisan.id}`
@@ -98,6 +99,7 @@ export default function ArtisanProfilePage() {
             <p className="text-sm lg:text-base text-ink-600 mb-2">{artisan.profession}{artisan.quartier ? ` · ${artisan.quartier}, ${artisan.town}` : ` · ${artisan.town}`}</p>
 
             <div className="flex items-center gap-2 flex-wrap mb-4">
+              <VerificationBadge level={artisan.verificationLevel} />
               {artisan.badges?.map(b => <Badge key={b} type={b} />)}
               <span className={`text-xs font-bold px-2 py-1 rounded-pill ${LEVEL_INFO[artisan.level]?.text || ''} ${LEVEL_INFO[artisan.level]?.bg || ''}`}>{artisan.level}</span>
             </div>
@@ -123,6 +125,29 @@ export default function ArtisanProfilePage() {
             <Section title="À propos">
               <p className="text-sm lg:text-base text-ink-600 leading-relaxed">{artisan.bio}</p>
               <p className="text-xs text-ink-400 mt-2">{artisan.horaires}</p>
+            </Section>
+
+            <Section title="Confiance et sécurité">
+              <div className="bg-white rounded-card shadow-card p-4">
+                <div className="flex items-start justify-between gap-3 mb-4">
+                  <div>
+                    <p className="font-bold text-ink-900">Niveau EasyJob</p>
+                    <p className="text-sm text-ink-600 mt-1">{verification.desc}</p>
+                  </div>
+                  <VerificationBadge level={artisan.verificationLevel} />
+                </div>
+                <div className="grid sm:grid-cols-2 gap-2">
+                  <TrustItem label="Téléphone" done={artisan.phoneVerified} />
+                  <TrustItem label="Identité" done={artisan.identityVerified} />
+                  <TrustItem label="Selfie / présence réelle" done={artisan.selfieVerified} />
+                  <TrustItem label="Adresse ou zone" done={artisan.addressVerified} />
+                  <TrustItem label="Métier / qualification" done={artisan.qualificationVerified} />
+                  <TrustItem label="Références" done={artisan.referencesVerified} />
+                </div>
+                <p className="text-xs text-ink-400 mt-4 pt-4 border-t border-surface-100">
+                  Les documents d'identité restent privés. EasyJob affiche uniquement le résultat de la vérification.
+                </p>
+              </div>
             </Section>
 
             {(artisan.diplomas?.length > 0 || artisan.certifications?.length > 0) && (
@@ -354,6 +379,15 @@ function CredentialBlock({ title, items }) {
           </div>
         ))}
       </div>
+    </div>
+  )
+}
+
+function TrustItem({ label, done }) {
+  return (
+    <div className="flex items-center gap-2 rounded-control border border-surface-100 px-3 py-2">
+      <Icon name={done ? 'checkCircle' : 'circle'} size={16} className={done ? 'text-success' : 'text-surface-200'} />
+      <span className={`text-sm ${done ? 'text-ink-900 font-semibold' : 'text-ink-400'}`}>{label}</span>
     </div>
   )
 }

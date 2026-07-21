@@ -11,6 +11,7 @@ import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
+import java.time.LocalDateTime;
 import java.util.Comparator;
 import java.util.List;
 
@@ -51,6 +52,9 @@ public class ArtisanService {
         if (dto.getCertifications() != null) artisan.setCertifications(dto.getCertifications());
         if (dto.getBusinessPhotos() != null) artisan.setBusinessPhotos(dto.getBusinessPhotos());
         if (dto.getPortfolio() != null) artisan.setPortfolio(dto.getPortfolio());
+        if (dto.getVerificationDocuments() != null) artisan.setVerificationDocuments(dto.getVerificationDocuments());
+        if (dto.getIdentityDocumentType() != null) artisan.setIdentityDocumentType(dto.getIdentityDocumentType());
+        if (dto.getIdentityDocumentRef() != null) artisan.setIdentityDocumentRef(dto.getIdentityDocumentRef());
         if (dto.getLatitude() != null) artisan.setLatitude(dto.getLatitude());
         if (dto.getLongitude() != null) artisan.setLongitude(dto.getLongitude());
 
@@ -69,6 +73,9 @@ public class ArtisanService {
         ArtisanDTO preview = artisanMapper.toDTO(artisan);
         if (!artisan.isCertified() && preview.getCompletude() >= 90) {
             artisan.setVerificationStatus("EN_VERIFICATION_48H");
+            if (artisan.getSubmittedForVerificationAt() == null) {
+                artisan.setSubmittedForVerificationAt(LocalDateTime.now());
+            }
         }
 
         Artisan updated = artisanRepository.save(artisan);
@@ -80,6 +87,54 @@ public class ArtisanService {
         Artisan artisan = artisanRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Artisan introuvable avec l'id : " + id));
         artisan.setCertified(true);
+        artisan.setVerificationStatus("VERIFIE");
+        artisan.setIdentityVerified(true);
+        artisan.setPhoneVerified(true);
+        artisan.setReviewedAt(LocalDateTime.now());
+        return artisanMapper.toDTO(artisanRepository.save(artisan));
+    }
+
+    public ArtisanDTO review(Integer id, ReviewArtisanDTO dto) {
+        Artisan artisan = artisanRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Artisan introuvable avec l'id : " + id));
+
+        if (dto.getPhoneVerified() != null) artisan.setPhoneVerified(dto.getPhoneVerified());
+        if (dto.getIdentityVerified() != null) artisan.setIdentityVerified(dto.getIdentityVerified());
+        if (dto.getSelfieVerified() != null) artisan.setSelfieVerified(dto.getSelfieVerified());
+        if (dto.getAddressVerified() != null) artisan.setAddressVerified(dto.getAddressVerified());
+        if (dto.getQualificationVerified() != null) artisan.setQualificationVerified(dto.getQualificationVerified());
+        if (dto.getReferencesVerified() != null) artisan.setReferencesVerified(dto.getReferencesVerified());
+        if (dto.getRiskScore() != null) artisan.setRiskScore(Math.max(0, Math.min(100, dto.getRiskScore())));
+        if (dto.getAdminReviewNote() != null) artisan.setAdminReviewNote(dto.getAdminReviewNote());
+
+        String status = dto.getStatus() != null ? dto.getStatus() : "EN_VERIFICATION_48H";
+        artisan.setVerificationStatus(status);
+        artisan.setReviewedAt(LocalDateTime.now());
+        artisan.setCertified("VERIFIE".equals(status) || "METIER_VERIFIE".equals(status) || "FIABLE_EASYJOB".equals(status));
+
+        return artisanMapper.toDTO(artisanRepository.save(artisan));
+    }
+
+    public ArtisanDTO suspend(Integer id, ReviewArtisanDTO dto) {
+        Artisan artisan = artisanRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Artisan introuvable avec l'id : " + id));
+        int days = dto.getSuspensionDays() != null ? dto.getSuspensionDays() : 30;
+        artisan.setSuspendedUntil(LocalDateTime.now().plusDays(Math.max(1, days)));
+        artisan.setSuspensionReason(dto.getSuspensionReason() != null ? dto.getSuspensionReason() : "Suspension administrative");
+        artisan.setVerificationStatus("SUSPENDU");
+        artisan.setCertified(false);
+        artisan.setReviewedAt(LocalDateTime.now());
+        if (dto.getAdminReviewNote() != null) artisan.setAdminReviewNote(dto.getAdminReviewNote());
+        return artisanMapper.toDTO(artisanRepository.save(artisan));
+    }
+
+    public ArtisanDTO reinstate(Integer id) {
+        Artisan artisan = artisanRepository.findById(id)
+                .orElseThrow(() -> new RuntimeException("Artisan introuvable avec l'id : " + id));
+        artisan.setSuspendedUntil(null);
+        artisan.setSuspensionReason(null);
+        artisan.setVerificationStatus(artisan.isCertified() ? "VERIFIE" : "A_REVOIR");
+        artisan.setReviewedAt(LocalDateTime.now());
         return artisanMapper.toDTO(artisanRepository.save(artisan));
     }
 
@@ -94,6 +149,11 @@ public class ArtisanService {
         Pageable pageable = PageRequest.of(page, size);
         Page<Artisan> artisans = artisanRepository.findAllPaged(pageable);
         return sortByTrust(artisans.map(artisanMapper::toDTO));
+    }
+
+    public Page<ArtisanDTO> findAllForAdmin(int page, int size) {
+        Pageable pageable = PageRequest.of(page, size);
+        return artisanRepository.findAllPaged(pageable).map(artisanMapper::toDTO);
     }
 
     public List<ArtisanDTO> findAllCertified() {
@@ -128,6 +188,12 @@ public class ArtisanService {
         return sortByTrust(artisanRepository.findByTown(townId, pageable).map(artisanMapper::toDTO));
     }
 
+    public Page<ArtisanDTO> searchByFilters(Integer townId, Integer professionId, String quartier, int page, int size) {
+        Pageable pageable = PageRequest.of(page, size);
+        String cleanQuartier = quartier != null && !quartier.isBlank() ? quartier.trim() : null;
+        return sortByTrust(artisanRepository.searchByFilters(townId, professionId, cleanQuartier, pageable).map(artisanMapper::toDTO));
+    }
+
     /**
      * Recherche géolocalisée : "un plombier à moins de 5km de moi". Ne
      * retourne que les artisans ayant renseigné un pin GPS, triés par
@@ -146,6 +212,7 @@ public class ArtisanService {
                 : artisanRepository.findAllWithCoordinates();
 
         List<ArtisanDTO> withDistance = candidates.stream()
+                .filter(this::isVisiblePublicly)
                 .map(artisan -> {
                     double distance = GeoUtils.distanceKm(lat, lng, artisan.getLatitude(), artisan.getLongitude());
                     ArtisanDTO dto = artisanMapper.toDTO(artisan);
@@ -167,8 +234,13 @@ public class ArtisanService {
     // pas besoin de complexifier la requête SQL pour un MVP (cf. philosophie "Simplicity First").
     private Page<ArtisanDTO> sortByTrust(Page<ArtisanDTO> page) {
         List<ArtisanDTO> sorted = page.getContent().stream()
+                .filter(a -> !a.isSuspended())
                 .sorted(Comparator.comparingDouble((ArtisanDTO a) -> a.getTrust().getTotal()).reversed())
                 .toList();
         return new PageImpl<>(sorted, page.getPageable(), page.getTotalElements());
+    }
+
+    private boolean isVisiblePublicly(Artisan artisan) {
+        return artisan.getSuspendedUntil() == null || artisan.getSuspendedUntil().isBefore(LocalDateTime.now());
     }
 }

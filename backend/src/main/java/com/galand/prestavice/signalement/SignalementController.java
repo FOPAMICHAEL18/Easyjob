@@ -26,6 +26,7 @@ public class SignalementController {
 
     @GetMapping
     @Operation(summary = "Lister tous les signalements (vue admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
     public ResponseEntity<List<SignalementDTO>> findAll() {
         return ResponseEntity.ok(signalementService.findAll());
     }
@@ -44,6 +45,7 @@ public class SignalementController {
 
     @PatchMapping("/{id}/status")
     @Operation(summary = "Modifier le statut de traitement d'un signalement (admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
     public ResponseEntity<SignalementDTO> updateStatus(@PathVariable Integer id, @RequestParam SignalementStatus status) {
         return ResponseEntity.ok(signalementService.updateStatus(id, status));
     }

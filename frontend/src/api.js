@@ -78,10 +78,14 @@ export const api = {
 
   // ---- Artisans ----
   getArtisans: (params) => request('/artisans/search', { params, auth: false }),
+  getAdminArtisans: (params) => request('/artisans/admin', { params }),
   getArtisan: (id) => request(`/artisans/${id}`, { auth: false }),
   getArtisanByUser: (userId) => request(`/artisans/by-user/${userId}`),
   createArtisan: (payload) => request('/artisans', { method: 'POST', body: payload }),
   updateArtisan: (id, payload) => request(`/artisans/${id}`, { method: 'PATCH', body: payload }),
+  reviewArtisan: (id, payload) => request(`/artisans/${id}/review`, { method: 'PATCH', body: payload }),
+  suspendArtisan: (id, payload) => request(`/artisans/${id}/suspend`, { method: 'PATCH', body: payload }),
+  reinstateArtisan: (id) => request(`/artisans/${id}/reinstate`, { method: 'PATCH' }),
 
   // ---- Demandes (requests) ----
   createRequest: (payload) => request('/requests', { method: 'POST', body: payload }),
@@ -116,7 +120,9 @@ export const api = {
 
   // ---- Signalements ----
   createSignalement: (payload) => request('/signalements', { method: 'POST', body: payload }),
+  getSignalements: () => request('/signalements'),
   getSignalementsByArtisan: (artisanId) => request(`/signalements/artisan/${artisanId}`),
+  updateSignalementStatus: (id, status) => request(`/signalements/${id}/status`, { method: 'PATCH', params: { status } }),
 
   // ---- Notifications ----
   getNotifications: (userId) => request(`/notifications/user/${userId}`),

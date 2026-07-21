@@ -51,6 +51,20 @@ public interface ArtisanRepository extends JpaRepository<Artisan, Integer> {
     @Query("SELECT a FROM Artisan a WHERE a.town.id = :townId ORDER BY a.certified DESC")
     Page<Artisan> findByTown(@Param("townId") Integer townId, Pageable pageable);
 
+    @Query("""
+            SELECT a FROM Artisan a
+            WHERE (:townId IS NULL OR a.town.id = :townId)
+            AND (:professionId IS NULL OR a.profession.id = :professionId)
+            AND (:quartier IS NULL OR LOWER(a.quartier) LIKE LOWER(CONCAT('%', :quartier, '%')))
+            ORDER BY a.certified DESC
+            """)
+    Page<Artisan> searchByFilters(
+            @Param("townId") Integer townId,
+            @Param("professionId") Integer professionId,
+            @Param("quartier") String quartier,
+            Pageable pageable
+    );
+
     Optional<Artisan> findByUserId(Integer userId);
 
     // Candidats pour la recherche géolocalisée : seuls les artisans ayant

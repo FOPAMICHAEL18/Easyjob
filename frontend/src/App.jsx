@@ -28,6 +28,7 @@ const FavorisPage = lazy(() => import('./FavorisPage.jsx'))
 const MesAvisPage = lazy(() => import('./MesAvisPage.jsx'))
 const SettingsPage = lazy(() => import('./SettingsPage.jsx'))
 const NotificationsPage = lazy(() => import('./NotificationsPage.jsx'))
+const AdminSecurityPage = lazy(() => import('./AdminSecurityPage.jsx'))
 
 function PageSpinner() {
   return (
@@ -47,10 +48,10 @@ export default function App() {
       <Suspense fallback={<PageSpinner />}>
         <Routes>
           {/* Pages publiques — accessibles sans compte, comme sur Fiverr/Upwork */}
-          <Route path="/" element={isAuthenticated ? <Navigate to="/accueil" replace /> : <LandingPage />} />
+          <Route path="/" element={isAuthenticated ? <AuthenticatedHome /> : <LandingPage />} />
           <Route path="/comment-ca-marche" element={<HowItWorksPage />} />
-          <Route path="/connexion" element={isAuthenticated ? <Navigate to="/accueil" replace /> : <LoginPage />} />
-          <Route path="/inscription" element={isAuthenticated ? <Navigate to="/accueil" replace /> : <SignupPage />} />
+          <Route path="/connexion" element={isAuthenticated ? <AuthenticatedHome /> : <LoginPage />} />
+          <Route path="/inscription" element={isAuthenticated ? <AuthenticatedHome /> : <SignupPage />} />
           <Route path="/explorer" element={<ExplorerPage />} />
           <Route path="/artisan/:id" element={<ArtisanProfilePage />} />
 
@@ -103,6 +104,9 @@ export default function App() {
           <Route path="/notifications" element={
             <ProtectedRoute><NotificationsPage /></ProtectedRoute>
           } />
+          <Route path="/admin/securite" element={
+            <ProtectedRoute requireRole="admin"><AdminSecurityPage /></ProtectedRoute>
+          } />
 
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
@@ -110,4 +114,11 @@ export default function App() {
       <ToastStack toasts={toasts} onDismiss={dismissToast} />
     </>
   )
+}
+
+function AuthenticatedHome() {
+  const { role } = useApp()
+  if (role === 'admin') return <Navigate to="/admin/securite" replace />
+  if (role === 'artisan') return <Navigate to="/dashboard-artisan" replace />
+  return <Navigate to="/accueil" replace />
 }
