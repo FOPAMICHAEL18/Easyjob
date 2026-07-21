@@ -6,6 +6,7 @@ import { PrimaryButton, GhostButton, SecondaryButton } from './UI.jsx'
 import LocationPicker from './LocationPicker.jsx'
 import { useApp } from './AppContext.jsx'
 import { api } from './api.js'
+import BrandLogo from './BrandLogo.jsx'
 
 const blankForm = {
   firstname: '',
@@ -27,6 +28,9 @@ const blankForm = {
   diplomas: [],
   certifications: [],
   businessPhotos: [],
+  verificationDocuments: [],
+  identityDocumentType: '',
+  identityDocumentRef: '',
   portfolio: []
 }
 
@@ -55,6 +59,7 @@ function scoreProfile(form, location) {
     { label: 'Structure physique', done: form.businessPhotos.length > 0, points: 8 },
     { label: 'Diplomes', done: form.diplomas.length > 0, points: 7 },
     { label: 'Certificats', done: form.certifications.length > 0, points: 5 },
+    { label: 'Preuves de verification', done: form.identityDocumentType && form.identityDocumentRef && form.verificationDocuments.length >= 2, points: 8 },
     { label: 'Position carte', done: !!location, points: 3 }
   ]
   return {
@@ -75,6 +80,7 @@ export default function ArtisanProfileSetupPage() {
   const [portfolioImage, setPortfolioImage] = useState('')
   const [diplomaText, setDiplomaText] = useState('')
   const [certificationText, setCertificationText] = useState('')
+  const [verificationDocText, setVerificationDocText] = useState('')
 
   const readFile = (file, callback) => {
     if (!file) return
@@ -109,6 +115,9 @@ export default function ArtisanProfileSetupPage() {
           diplomas: cleanList(a?.diplomas),
           certifications: cleanList(a?.certifications),
           businessPhotos: a?.businessPhotos || [],
+          verificationDocuments: cleanList(a?.verificationDocuments),
+          identityDocumentType: a?.identityDocumentType || '',
+          identityDocumentRef: a?.identityDocumentRef || '',
           portfolio: a?.portfolio || []
         })
         if (a?.latitude != null && a?.longitude != null) {
@@ -141,6 +150,22 @@ export default function ArtisanProfileSetupPage() {
     if (!clean) return
     setForm(prev => ({ ...prev, [field]: [...prev[field], clean] }))
     reset('')
+  }
+
+  const addVerificationFile = (file) => {
+    if (!file) return
+    const allowed = file.type.startsWith('image/') || file.type === 'application/pdf'
+    if (!allowed) {
+      pushToast('Ajoutez une image ou un PDF', 'warning')
+      return
+    }
+    const reader = new FileReader()
+    reader.onload = () => {
+      const payload = `${file.name}::${reader.result}`
+      setForm(prev => ({ ...prev, verificationDocuments: [...prev.verificationDocuments, payload] }))
+      pushToast('Preuve ajoutée', 'success')
+    }
+    reader.readAsDataURL(file)
   }
 
   const removeListItem = (field, index) => {
@@ -193,6 +218,9 @@ export default function ArtisanProfileSetupPage() {
         diplomas: cleanList(form.diplomas),
         certifications: cleanList(form.certifications),
         businessPhotos: form.businessPhotos,
+        verificationDocuments: cleanList(form.verificationDocuments),
+        identityDocumentType: form.identityDocumentType,
+        identityDocumentRef: form.identityDocumentRef,
         portfolio: form.portfolio,
         latitude: location?.lat ?? null,
         longitude: location?.lng ?? null
@@ -223,10 +251,7 @@ export default function ArtisanProfileSetupPage() {
       <header className="sticky top-0 z-40 h-16 bg-white border-b border-surface-200">
         <div className="max-w-content mx-auto h-full px-4 lg:px-8 flex items-center gap-4">
           <button onClick={() => navigate('/dashboard-artisan')} className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-control bg-primary flex items-center justify-center">
-              <Icon name="wrench" size={16} className="text-white" />
-            </span>
-            <span className="font-extrabold text-lg text-ink-900">EasyJob</span>
+            <BrandLogo markSize={32} className="text-lg" />
           </button>
           <nav className="hidden lg:flex items-center gap-1 mx-auto">
             <NavLink to="/dashboard-artisan" className="px-3 py-2 text-sm font-semibold text-ink-600 hover:text-primary">Accueil</NavLink>
@@ -301,6 +326,65 @@ export default function ArtisanProfileSetupPage() {
                       <Input value={form.email} disabled />
                     </Field>
                   </div>
+                </Panel>
+
+                <Panel title="Vérification EasyJob">
+                  <div className="rounded-control bg-primary-50 border border-primary/15 p-4 mb-5">
+                    <p className="font-bold text-ink-900 text-sm">Objectif sécurité</p>
+                    <p className="text-sm text-ink-600 mt-1">
+                      Ces éléments permettent à EasyJob de confirmer votre identité, votre métier et vos références avant d'afficher un badge de confiance.
+                    </p>
+                  </div>
+                  <div className="grid sm:grid-cols-2 gap-4 mb-5">
+                    <Field label="Type de pièce">
+                      <Select value={form.identityDocumentType} onChange={e => setField('identityDocumentType', e.target.value)}>
+                        <option value="">Sélectionner</option>
+                        <option value="CNI">CNI</option>
+                        <option value="PASSEPORT">Passeport</option>
+                        <option value="CARTE_SEJOUR">Carte de séjour</option>
+                        <option value="AUTRE">Autre pièce officielle</option>
+                      </Select>
+                    </Field>
+                    <Field label="Référence masquée">
+                      <Input value={form.identityDocumentRef} onChange={e => setField('identityDocumentRef', e.target.value)} placeholder="Ex: derniers chiffres CNI" />
+                    </Field>
+                  </div>
+                  <div>
+                    <p className="text-sm font-semibold text-ink-900 mb-2">Preuves fournies</p>
+                    <div className="grid sm:grid-cols-[1fr_auto] gap-2 mb-3">
+                      <Input
+                        value={verificationDocText}
+                        onChange={e => setVerificationDocText(e.target.value)}
+                        placeholder="Ex: CNI recto, selfie, justificatif domicile..."
+                      />
+                      <button
+                        type="button"
+                        onClick={() => addListItem('verificationDocuments', verificationDocText, setVerificationDocText)}
+                        className="inline-flex items-center justify-center gap-2 bg-white text-primary font-bold rounded-control px-4 py-3 border border-primary hover:bg-primary-50"
+                      >
+                        <Icon name="plus" size={16} /> Texte
+                      </button>
+                    </div>
+                    <label className="inline-flex items-center justify-center gap-2 bg-primary text-white font-bold rounded-control px-5 py-3 cursor-pointer mb-4">
+                      <Icon name="camera" size={16} /> Importer CNI / selfie / PDF
+                      <input
+                        type="file"
+                        accept="image/*,application/pdf,.pdf"
+                        className="hidden"
+                        onChange={e => {
+                          addVerificationFile(e.target.files?.[0])
+                          e.target.value = ''
+                        }}
+                      />
+                    </label>
+                    <VerificationDocumentList
+                      items={form.verificationDocuments}
+                      onRemove={index => removeListItem('verificationDocuments', index)}
+                    />
+                  </div>
+                  <p className="text-xs text-ink-400 mt-4">
+                    Les preuves servent à la revue admin. Le public voit seulement le niveau de confiance, jamais vos documents.
+                  </p>
                 </Panel>
 
                 <Panel title="Structure physique">
@@ -562,4 +646,51 @@ function ListEditor({ title, value, onChange, onAdd, items, onRemove, placeholde
       </div>
     </div>
   )
+}
+
+function VerificationDocumentList({ items, onRemove }) {
+  if (!items.length) {
+    return <p className="text-xs text-ink-400">Aucune preuve ajoutée pour le moment.</p>
+  }
+
+  return (
+    <div className="space-y-2">
+      {items.map((item, index) => {
+        const { name, src, isFile } = parseVerificationDocument(item)
+        const isImage = src?.startsWith('data:image/')
+        return (
+          <div key={`${name}-${index}`} className="flex items-center gap-3 bg-surface-50 border border-surface-200 rounded-control px-3 py-2">
+            {isImage ? (
+              <img src={src} alt={name} className="w-10 h-10 rounded-control object-cover border border-surface-200" />
+            ) : (
+              <span className="w-10 h-10 rounded-control bg-primary-50 text-primary flex items-center justify-center flex-shrink-0">
+                <Icon name={isFile ? 'image' : 'shield'} size={17} />
+              </span>
+            )}
+            <span className="flex-1 min-w-0">
+              <span className="block text-sm font-semibold text-ink-900 truncate">{name}</span>
+              <span className="block text-xs text-ink-400">{isFile ? 'Fichier importé' : 'Preuve déclarée'}</span>
+            </span>
+            <button type="button" onClick={() => onRemove(index)} className="text-ink-400 hover:text-danger" aria-label="Retirer">
+              <Icon name="x" size={15} />
+            </button>
+          </div>
+        )
+      })}
+    </div>
+  )
+}
+
+function parseVerificationDocument(item) {
+  const text = String(item || '')
+  const marker = '::data:'
+  const markerIndex = text.indexOf(marker)
+  if (markerIndex > -1) {
+    return {
+      name: text.slice(0, markerIndex) || 'Preuve importée',
+      src: text.slice(markerIndex + 2),
+      isFile: true
+    }
+  }
+  return { name: text, src: '', isFile: false }
 }

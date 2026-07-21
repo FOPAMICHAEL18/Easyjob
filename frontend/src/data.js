@@ -352,10 +352,45 @@ export const DEMANDES_EXEMPLE = [
 
 export const BADGE_LABELS = {
   verifie: { label: 'Vérifié', color: 'success' },
+  identite: { label: 'Identité vérifiée', color: 'success' },
+  'metier-verifie': { label: 'Métier vérifié', color: 'secondary' },
   'top-note': { label: 'Top-noté', color: 'gold' },
   nouveau: { label: 'Nouveau', color: 'newbadge' },
   rapide: { label: 'Rapide', color: 'secondary' },
   populaire: { label: 'Populaire', color: 'pink' }
+}
+
+export const VERIFICATION_LEVELS = {
+  NON_VERIFIE: {
+    label: 'Non vérifié',
+    short: 'Non vérifié',
+    cls: 'bg-surface-100 text-ink-600',
+    desc: 'Profil créé, preuves non encore validées par EasyJob.'
+  },
+  IDENTITE_VERIFIEE: {
+    label: 'Identité vérifiée',
+    short: 'Identité',
+    cls: 'bg-info/10 text-info',
+    desc: 'Téléphone, pièce d’identité ou selfie contrôlé par l’équipe.'
+  },
+  METIER_VERIFIE: {
+    label: 'Métier vérifié',
+    short: 'Métier',
+    cls: 'bg-secondary/10 text-secondary',
+    desc: 'Identité et preuves de métier contrôlées.'
+  },
+  FIABLE_EASYJOB: {
+    label: 'Fiable EasyJob',
+    short: 'Fiable',
+    cls: 'bg-success/10 text-success',
+    desc: 'Identité, métier et historique client positifs.'
+  },
+  SUSPENDU: {
+    label: 'Suspendu',
+    short: 'Suspendu',
+    cls: 'bg-danger/10 text-danger',
+    desc: 'Profil temporairement retiré suite à une revue de sécurité.'
+  }
 }
 
 // Niveau calculé par la plateforme (backend) à partir de plusieurs critères

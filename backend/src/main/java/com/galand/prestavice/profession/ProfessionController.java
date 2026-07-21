@@ -30,13 +30,13 @@ public class ProfessionController {
                 .body(professionService.create(profession));
     }
 
-    @GetMapping
+    @GetMapping({"", "/"})
     @Operation(summary = "Lister toutes les professions")
     public ResponseEntity<List<Profession>> findAll() {
         return ResponseEntity.ok(professionService.findAll());
     }
 
-    @GetMapping("/{id}")
+    @GetMapping({"/{id}", "/{id}/"})
     @Operation(summary = "Obtenir une profession par son identifiant")
     public ResponseEntity<Profession> findById(
             @PathVariable int id

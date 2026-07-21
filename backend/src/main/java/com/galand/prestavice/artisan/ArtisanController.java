@@ -39,6 +39,27 @@ public class ArtisanController {
         return ResponseEntity.ok(artisanService.certify(id));
     }
 
+    @PatchMapping("/{id}/review")
+    @Operation(summary = "Revoir le dossier de vérification d'un artisan (admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
+    public ResponseEntity<ArtisanDTO> review(@PathVariable Integer id, @RequestBody ReviewArtisanDTO dto) {
+        return ResponseEntity.ok(artisanService.review(id, dto));
+    }
+
+    @PatchMapping("/{id}/suspend")
+    @Operation(summary = "Suspendre temporairement un artisan (admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
+    public ResponseEntity<ArtisanDTO> suspend(@PathVariable Integer id, @RequestBody ReviewArtisanDTO dto) {
+        return ResponseEntity.ok(artisanService.suspend(id, dto));
+    }
+
+    @PatchMapping("/{id}/reinstate")
+    @Operation(summary = "Réactiver un artisan suspendu (admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
+    public ResponseEntity<ArtisanDTO> reinstate(@PathVariable Integer id) {
+        return ResponseEntity.ok(artisanService.reinstate(id));
+    }
+
     @DeleteMapping("/{id}")
     @Operation(summary = "Supprimer un artisan")
     public ResponseEntity<Void> delete(@PathVariable Integer id) {
@@ -52,6 +73,15 @@ public class ArtisanController {
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "20") int size) {
         return ResponseEntity.ok(artisanService.findAll(page, size));
+    }
+
+    @GetMapping("/admin")
+    @Operation(summary = "Lister tous les artisans pour la revue sécurité (admin)")
+    @org.springframework.security.access.prepost.PreAuthorize("hasAuthority('ROLE_ADMIN')")
+    public ResponseEntity<Page<ArtisanDTO>> findAllForAdmin(
+            @RequestParam(defaultValue = "0") int page,
+            @RequestParam(defaultValue = "100") int size) {
+        return ResponseEntity.ok(artisanService.findAllForAdmin(page, size));
     }
 
     @GetMapping("/certified")
@@ -77,6 +107,7 @@ public class ArtisanController {
     public ResponseEntity<Page<ArtisanDTO>> search(
             @RequestParam(required = false) Integer townId,
             @RequestParam(required = false) Integer professionId,
+            @RequestParam(required = false) String quartier,
             @RequestParam(required = false) Double lat,
             @RequestParam(required = false) Double lng,
             @RequestParam(required = false) Double radiusKm,
@@ -86,6 +117,9 @@ public class ArtisanController {
         // Recherche géolocalisée : prioritaire si lat/lng fournis (ex: bouton "Près de moi")
         if (lat != null && lng != null) {
             return ResponseEntity.ok(artisanService.searchNear(lat, lng, radiusKm, professionId, page, size));
+        }
+        if (quartier != null && !quartier.isBlank()) {
+            return ResponseEntity.ok(artisanService.searchByFilters(townId, professionId, quartier, page, size));
         }
         if (townId != null && professionId != null) {
             return ResponseEntity.ok(artisanService.findByTownAndProfession(townId, professionId, page, size));

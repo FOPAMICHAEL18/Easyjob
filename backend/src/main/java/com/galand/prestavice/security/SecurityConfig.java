@@ -10,6 +10,7 @@ import org.springframework.security.config.annotation.authentication.configurati
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.http.HttpMethod;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -76,10 +77,11 @@ public class SecurityConfig {
                         // Documentation
                         .requestMatchers("/swagger-ui/**", "/v3/api-docs/**", "/swagger-ui.html").permitAll()
                         // Referentiels publics (professions, villes) — nécessaires avant connexion
-                        .requestMatchers("GET", "/api/v1/professions/**", "/api/v1/towns/**").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/professions", "/api/v1/professions/**",
+                                "/api/v1/towns", "/api/v1/towns/**").permitAll()
                         // Recherche et consultation publiques (parcours visiteur, cf. frontend ExplorerPage)
-                        .requestMatchers("GET", "/api/v1/artisans/**", "/api/v1/avis/**").permitAll()
-                        .requestMatchers("GET", "/api/v1/requests", "/api/v1/requests/profession/**",
+                        .requestMatchers(HttpMethod.GET, "/api/v1/artisans/**", "/api/v1/avis/**").permitAll()
+                        .requestMatchers(HttpMethod.GET, "/api/v1/requests", "/api/v1/requests/profession/**",
                                 "/api/v1/requests/town/**", "/api/v1/requests/district").permitAll()
                         .anyRequest().authenticated()
                 )

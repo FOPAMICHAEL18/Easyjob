@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Icon } from './Icon.jsx'
 import { QUIZ_CLIENT, QUIZ_ARTISAN } from './data.js'
+import BrandLogo from './BrandLogo.jsx'
 
 // Contenu éducatif repris du quiz d'onboarding, désormais présenté comme un
 // guide consultable librement plutôt qu'imposé avant l'accès à l'app.
@@ -60,10 +61,7 @@ export default function HowItWorksPage() {
       <header className="sticky top-0 z-40 bg-white border-b border-surface-200">
         <div className="max-w-content mx-auto w-full h-16 flex items-center gap-3 px-4 lg:px-8">
           <Link to="/" className="flex items-center gap-2 flex-shrink-0">
-            <span className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <Icon name="wrench" size={16} className="text-white" />
-            </span>
-            <span className="font-extrabold text-lg text-ink-900 tracking-tight">EasyJob</span>
+            <BrandLogo markSize={32} className="text-lg" />
           </Link>
           <div className="flex-1" />
           <Link to="/explorer" className="text-sm font-semibold text-primary">Explorer les prestataires</Link>

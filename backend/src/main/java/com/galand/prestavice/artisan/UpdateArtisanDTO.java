@@ -24,6 +24,9 @@ public class UpdateArtisanDTO {
     private List<String> certifications;
     private List<String> businessPhotos;
     private List<PortfolioItem> portfolio;
+    private List<String> verificationDocuments;
+    private String identityDocumentType;
+    private String identityDocumentRef;
 
     @DecimalMin(value = "-90.0", message = "Latitude invalide")
     @DecimalMax(value = "90.0", message = "Latitude invalide")

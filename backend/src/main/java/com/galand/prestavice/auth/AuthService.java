@@ -25,6 +25,9 @@ public class AuthService {
     private final AuthenticationManager authenticationManager;
 
     public AuthResponseDTO register(RegisterRequestDTO dto) {
+        if ("admin".equalsIgnoreCase(dto.getRole())) {
+            throw new IllegalArgumentException("La création d'un compte admin est réservée à l'équipe EasyJob");
+        }
         if (userRepository.existsByEmail(dto.getEmail())) {
             throw new IllegalArgumentException("Un compte existe déjà avec cet email");
         }

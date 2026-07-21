@@ -29,13 +29,13 @@ public class TownController {
                 .body(townService.create(town));
     }
 
-    @GetMapping
+    @GetMapping({"", "/"})
     @Operation(summary = "Lister toutes les villes")
     public ResponseEntity<List<Town>> findAll() {
         return ResponseEntity.ok(townService.findAll());
     }
 
-    @GetMapping("/{id}")
+    @GetMapping({"/{id}", "/{id}/"})
     @Operation(summary = "Obtenir une ville par son identifiant")
     public ResponseEntity<Town> findById(@PathVariable int id) {
         return ResponseEntity.ok(townService.findById(id));

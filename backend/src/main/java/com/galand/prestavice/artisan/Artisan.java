@@ -11,6 +11,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.util.List;
+import java.time.LocalDateTime;
 
 @Data
 @AllArgsConstructor
@@ -74,6 +75,29 @@ public class Artisan {
     private List<String> businessPhotos;
 
     private String verificationStatus;
+
+    @Builder.Default
+    private String verificationLevel = "NON_VERIFIE";
+
+    @ElementCollection
+    @CollectionTable(name = "artisan_verification_documents", joinColumns = @JoinColumn(name = "artisan_id"))
+    @Column(name = "document", columnDefinition = "TEXT")
+    private List<String> verificationDocuments;
+
+    private String identityDocumentType;
+    private String identityDocumentRef;
+    private boolean phoneVerified;
+    private boolean identityVerified;
+    private boolean selfieVerified;
+    private boolean addressVerified;
+    private boolean qualificationVerified;
+    private boolean referencesVerified;
+    private Integer riskScore;
+    private String adminReviewNote;
+    private LocalDateTime submittedForVerificationAt;
+    private LocalDateTime reviewedAt;
+    private LocalDateTime suspendedUntil;
+    private String suspensionReason;
 
     @ElementCollection
     @CollectionTable(name = "artisan_portfolio", joinColumns = @JoinColumn(name = "artisan_id"))

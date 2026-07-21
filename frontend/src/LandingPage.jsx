@@ -4,6 +4,7 @@ import { CATEGORIES, ARTISANS } from './data.js'
 import { StarRating, Badge } from './UI.jsx'
 import { Avatar, ImageBox } from './ImageBox.jsx'
 import { useApp } from './AppContext.jsx'
+import BrandLogo from './BrandLogo.jsx'
 
 // Vitrine de métiers mise en avant sur la landing — un menuisier, un plombier,
 // un électricien, un peintre, comme demandé (photos réelles depuis data.js).
@@ -27,10 +28,7 @@ export default function LandingPage() {
       <header className="sticky top-0 z-40 bg-white border-b border-surface-200">
         <div className="max-w-content mx-auto w-full h-16 flex items-center justify-between px-4 lg:px-8">
           <Link to="/" className="flex items-center gap-2">
-            <span className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-              <Icon name="wrench" size={16} className="text-white" />
-            </span>
-            <span className="font-extrabold text-lg text-ink-900 tracking-tight">EasyJob</span>
+            <BrandLogo markSize={32} className="text-lg" />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">

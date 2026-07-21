@@ -17,6 +17,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Component;
 
 import java.time.Duration;
+import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -40,6 +41,7 @@ public class ArtisanMapper {
         TrustDTO trust = avisService.computeTrust(artisan.getId());
         String level = computeLevel(completedJobs, trust);
         int completude = computeCompletude(artisan, trust);
+        String verificationLevel = computeVerificationLevel(artisan, completedJobs, trust);
         List<String> badges = computeBadges(artisan, completedJobs, trust, favorisCount);
 
         List<ArtisanDTO.PortfolioItemDTO> portfolioDTOs = artisan.getPortfolio() == null
@@ -76,6 +78,23 @@ public class ArtisanMapper {
                 .certifications(artisan.getCertifications() != null ? artisan.getCertifications() : new ArrayList<>())
                 .businessPhotos(artisan.getBusinessPhotos() != null ? artisan.getBusinessPhotos() : new ArrayList<>())
                 .verificationStatus(artisan.getVerificationStatus())
+                .verificationLevel(verificationLevel)
+                .verificationDocuments(artisan.getVerificationDocuments() != null ? artisan.getVerificationDocuments() : new ArrayList<>())
+                .identityDocumentType(artisan.getIdentityDocumentType())
+                .identityDocumentRef(maskDocumentRef(artisan.getIdentityDocumentRef()))
+                .phoneVerified(artisan.isPhoneVerified())
+                .identityVerified(artisan.isIdentityVerified())
+                .selfieVerified(artisan.isSelfieVerified())
+                .addressVerified(artisan.isAddressVerified())
+                .qualificationVerified(artisan.isQualificationVerified())
+                .referencesVerified(artisan.isReferencesVerified())
+                .riskScore(artisan.getRiskScore() != null ? artisan.getRiskScore() : 50)
+                .adminReviewNote(artisan.getAdminReviewNote())
+                .submittedForVerificationAt(artisan.getSubmittedForVerificationAt())
+                .reviewedAt(artisan.getReviewedAt())
+                .suspendedUntil(artisan.getSuspendedUntil())
+                .suspensionReason(artisan.getSuspensionReason())
+                .suspended(isSuspended(artisan))
                 .level(level)
                 .completedJobs((int) completedJobs)
                 .favorisCount((int) favorisCount)
@@ -129,6 +148,8 @@ public class ArtisanMapper {
     private List<String> computeBadges(Artisan artisan, long completedJobs, TrustDTO trust, long favorisCount) {
         List<String> badges = new ArrayList<>();
         if (artisan.isCertified()) badges.add("verifie");
+        if (artisan.isIdentityVerified()) badges.add("identite");
+        if (artisan.isQualificationVerified()) badges.add("metier-verifie");
         if (trust.getReviewCount() >= 5 && trust.getTotal() >= 4.5) badges.add("top-note");
         if (favorisCount >= 10) badges.add("populaire");
         if (completedJobs < 5) badges.add("nouveau");
@@ -186,11 +207,44 @@ public class ArtisanMapper {
                 .certifications(dto.getCertifications())
                 .businessPhotos(dto.getBusinessPhotos())
                 .verificationStatus("BROUILLON")
+                .verificationLevel("NON_VERIFIE")
+                .verificationDocuments(dto.getVerificationDocuments())
+                .identityDocumentType(dto.getIdentityDocumentType())
+                .identityDocumentRef(dto.getIdentityDocumentRef())
+                .phoneVerified(false)
+                .identityVerified(false)
+                .selfieVerified(false)
+                .addressVerified(false)
+                .qualificationVerified(false)
+                .referencesVerified(false)
+                .riskScore(50)
                 .portfolio(dto.getPortfolio())
                 .build();
     }
 
     public List<ArtisanDTO> toDTOList(List<Artisan> artisanList) {
         return artisanList.stream().map(this::toDTO).toList();
+    }
+
+    private String computeVerificationLevel(Artisan artisan, long completedJobs, TrustDTO trust) {
+        if (isSuspended(artisan)) return "SUSPENDU";
+        if (artisan.isIdentityVerified() && artisan.isQualificationVerified()
+                && trust.getReviewCount() >= 3 && trust.getTotal() >= 4.2 && completedJobs >= 3) {
+            return "FIABLE_EASYJOB";
+        }
+        if (artisan.isIdentityVerified() && artisan.isQualificationVerified()) return "METIER_VERIFIE";
+        if (artisan.isIdentityVerified()) return "IDENTITE_VERIFIEE";
+        return "NON_VERIFIE";
+    }
+
+    private boolean isSuspended(Artisan artisan) {
+        return artisan.getSuspendedUntil() != null && artisan.getSuspendedUntil().isAfter(LocalDateTime.now());
+    }
+
+    private String maskDocumentRef(String ref) {
+        if (ref == null || ref.isBlank()) return null;
+        String clean = ref.trim();
+        if (clean.length() <= 4) return "****";
+        return "****" + clean.substring(clean.length() - 4);
     }
 }

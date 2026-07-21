@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { PageLayout } from './Layout.jsx'
 import { Icon } from './Icon.jsx'
-import { StarRating, PrimaryButton } from './UI.jsx'
+import { StarRating, PrimaryButton, VerificationBadge } from './UI.jsx'
 import { Avatar } from './ImageBox.jsx'
-import { LEVEL_INFO } from './data.js'
+import { LEVEL_INFO, VERIFICATION_LEVELS } from './data.js'
 import { useApp } from './AppContext.jsx'
 import { api } from './api.js'
 import { artisanAvatar } from './artisanImages.js'
@@ -48,6 +48,7 @@ export default function ArtisanDashboardPage() {
   const level = LEVEL_INFO[artisan?.level] || {}
   const pendingVerification = artisan && !artisan.certified && completion >= 90
   const missingProfile = !artisan
+  const verification = VERIFICATION_LEVELS[artisan?.verificationLevel] || VERIFICATION_LEVELS.NON_VERIFIE
 
   return (
     <PageLayout>
@@ -76,6 +77,13 @@ export default function ArtisanDashboardPage() {
           <div className="bg-secondary/10 border border-secondary/20 rounded-card p-4 mb-6">
             <p className="font-bold text-secondary">Profil en attente de vérification</p>
             <p className="text-sm text-ink-600 mt-1">Notre équipe vérifie vos informations. Délai maximum : 48h.</p>
+          </div>
+        )}
+
+        {artisan?.suspended && (
+          <div className="bg-danger/10 border border-danger/20 rounded-card p-4 mb-6">
+            <p className="font-bold text-danger">Profil suspendu</p>
+            <p className="text-sm text-ink-600 mt-1">{artisan.suspensionReason || 'Votre profil est retiré le temps de la revue sécurité.'}</p>
           </div>
         )}
 
@@ -136,9 +144,17 @@ export default function ArtisanDashboardPage() {
               <div className="space-y-3 text-sm">
                 <Row label="Niveau" value={artisan?.level || 'Nouveau'} />
                 <Row label="Badge vérifié" value={artisan?.certified ? 'Actif' : 'Non actif'} />
+                <Row label="Confiance" value={<VerificationBadge level={artisan?.verificationLevel} compact />} />
                 <Row label="Éligible urgent" value={artisan?.certified && trust >= 4.5 ? 'Oui' : 'Non'} />
               </div>
               {artisan?.level && <p className="text-xs text-ink-400 mt-3">{level.desc}</p>}
+              <p className="text-xs text-ink-400 mt-2">{verification.desc}</p>
+              <div className="grid grid-cols-2 gap-2 mt-4">
+                <Check label="Identité" done={artisan?.identityVerified} />
+                <Check label="Métier" done={artisan?.qualificationVerified} />
+                <Check label="Adresse" done={artisan?.addressVerified} />
+                <Check label="Références" done={artisan?.referencesVerified} />
+              </div>
             </div>
 
             <div className="bg-neutral rounded-card p-5 text-white">
@@ -171,6 +187,15 @@ function Row({ label, value }) {
     <div className="flex items-center justify-between">
       <span className="text-ink-400">{label}</span>
       <span className="font-bold text-ink-900">{value}</span>
+    </div>
+  )
+}
+
+function Check({ label, done }) {
+  return (
+    <div className="flex items-center gap-1.5 text-xs">
+      <Icon name={done ? 'checkCircle' : 'circle'} size={14} className={done ? 'text-success' : 'text-surface-200'} />
+      <span className={done ? 'text-ink-900 font-semibold' : 'text-ink-400'}>{label}</span>
     </div>
   )
 }
